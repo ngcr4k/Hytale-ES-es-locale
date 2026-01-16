@@ -1,0 +1,2261 @@
+# === assetEditor ===
+assetEditor.mainMenu.connection.connecting = Conectando al servidor...
+assetEditor.mainMenu.connection.authenticating = Autenticando...
+assetEditor.mainMenu.title = Abrir Editor
+assetEditor.mainMenu.cosmeticsEditor = Cosméticos
+assetEditor.mainMenu.servers = Servidores
+assetEditor.mainMenu.disconnectionContainer.title = ¡Desconectado del Servidor!
+assetEditor.mainMenu.disconnectionContainer.reconnect = Reconectar
+assetEditor.mainMenu.connection.error.failedAuthentication = Error al autenticar con el servidor
+assetEditor.mainMenu.connection.error.failedToEstablishConnection = Error al establecer conexión con el servidor
+assetEditor.mainMenu.settingsButton = Configuración
+
+assetEditor.settings.title = Configuración
+
+assetEditor.settings.setting.diagnosticMode = Modo Diagnóstico
+assetEditor.settings.setting.useSystemLanguage = Usar Idioma del Sistema
+assetEditor.settings.setting.language = Idioma
+assetEditor.settings.setting.fullscreen = Pantalla Completa
+assetEditor.settings.setting.exportPath = Carpeta de Exportación
+assetEditor.settings.setting.exportPath.dialogTitle = Seleccionar una Carpeta de Exportación
+assetEditor.settings.setting.exportPath.dialogConfirmationButton = Seleccionar como Carpeta de Exportación
+
+assetEditor.mainMenu.errors.failedToSaveServerList = Error al guardar la lista de servidores
+
+assetEditor.mainMenu.serverModal.titleAdd = Añadir Servidor
+assetEditor.mainMenu.serverModal.titleEdit = Editar Servidor
+assetEditor.mainMenu.serverModal.errors.enterName = Introduce un nombre
+assetEditor.mainMenu.serverModal.errors.enterHostname = Introduce un hostname
+assetEditor.mainMenu.serverModal.errors.nameAlreadyInUse = Este nombre ya está en uso.
+
+assetEditor.mainMenu.removeServerModal.title = ¿Eliminar servidor "{serverName}" de la lista?
+
+assetEditor.ipcServerConfirmation.title = ¿Conectar al Servidor?
+assetEditor.ipcServerConfirmation.description = ¿Quieres desconectarte de este servidor y conectarte a "{serverName}"?
+
+assetEditor.assetBrowser.searchAssetsPlaceholder = Buscar Assets
+assetEditor.assetBrowser.findAsset = Buscar Asset
+assetEditor.assetBrowser.delete = Eliminar
+assetEditor.assetBrowser.rename = Renombrar
+assetEditor.assetBrowser.duplicate = Duplicar
+assetEditor.assetBrowser.findInFolder = Buscar en Carpeta
+assetEditor.assetBrowser.copyPath = Copiar Ruta
+assetEditor.assetBrowser.showInFinder = Mostrar en Finder
+assetEditor.assetBrowser.showInExplorer = Mostrar en Explorador
+assetEditor.assetBrowser.createInFolder = Crear {assetType} en Carpeta
+assetEditor.assetBrowser.createAssetInFolder = Crear asset en Carpeta
+assetEditor.assetBrowser.createFolder = Crear Carpeta
+assetEditor.assetBrowser.create = Crear {assetType}
+assetEditor.assetBrowser.tabs.cosmetics = Cosméticos
+assetEditor.assetBrowser.tabs.server = Servidor
+assetEditor.assetBrowser.tabs.common = Común
+assetEditor.assetBrowser.tooltips.collapseAll = Colapsar todos los directorios
+assetEditor.assetBrowser.tooltips.createNewAsset = Crear un nuevo asset
+assetEditor.assetBrowser.tooltips.filter = Filtrar
+assetEditor.assetBrowser.export = Exportar Asset
+assetEditor.assetBrowser.exportAndDiscard = Exportar Asset y Descartar
+assetEditor.assetBrowser.discard = Descartar Cambios
+
+assetEditor.changeConfirmationModal.title = Confirmación requerida
+assetEditor.changeConfirmationModal.text = Cambiar este valor eliminará algunas propiedades existentes.
+
+assetEditor.assetReferenceOrInlineEditor.useExisting = Referenciar Existente
+assetEditor.assetReferenceOrInlineEditor.createEmbedded = Crear Integrado
+assetEditor.assetReferenceOrInlineEditor.reference = Referencia a {assetType}
+
+assetEditor.assetDropdownEditor.openAssetTooltip = Abrir asset en nueva pestaña
+assetEditor.assetDropdownEditor.createAssetTooltip = Crear y asignar nuevo {assetType}
+
+assetEditor.listEditor.empty = Esta lista está vacía
+assetEditor.listEditor.header = {count} Entradas de Lista
+assetEditor.mapEditor.empty = Este mapa está vacío
+assetEditor.mapEditor.header = {count} Entradas de Mapa
+
+assetEditor.jsonObjectEditor.json = JSON
+assetEditor.jsonObjectEditor.jsonParseError = JSON: Error al analizar
+
+assetEditor.changelogModal.newVersion = Nuevo
+assetEditor.changelogModal.title = Novedades
+
+assetEditor.backends.local = Editando: Assets Locales
+assetEditor.backends.server = Editando: Assets del Servidor
+assetEditor.backends.tooltip = Haz clic para abrir el directorio de exportación
+
+assetEditor.mode.editor = Editor
+assetEditor.mode.source = Código
+
+assetEditor.editor.searchProperties = Buscar Propiedades
+
+assetEditor.property.title = Propiedad "{name}"
+assetEditor.property.remove = Eliminar
+assetEditor.property.renameKey = Renombrar Clave
+assetEditor.property.moveDown = Mover Abajo
+assetEditor.property.moveUp = Mover Arriba
+assetEditor.property.createEmbeddedAsset = Convertir a Asset Integrado
+assetEditor.property.createDedicatedAsset = Convertir a Asset Dedicado
+assetEditor.property.collapseAllEntries = Colapsar Todas las Entradas
+assetEditor.property.uncollapseAllEntries = Expandir Todas las Entradas
+assetEditor.property.openAssetInNewTab = Abrir Asset en Nueva Pestaña
+assetEditor.property.copyAndReferenceAsset = Copiar y Referenciar Asset
+assetEditor.property.createAndReferenceAsset = Crear y Referenciar Asset
+assetEditor.property.insertSiblingBefore = Insertar Hermano Antes
+assetEditor.property.insertSiblingAfter = Insertar Hermano Después
+assetEditor.property.list = Lista
+assetEditor.property.map = Mapa
+assetEditor.property.copyValue = Copiar Valor
+assetEditor.property.pasteValue = Pegar Valor
+assetEditor.property.map.insertLabel = Insertar
+assetEditor.property.errors.keyAlreadyExists = Esta clave ya está en uso
+
+assetEditor.property.tooltip.arrayItem = Índice: {index}
+assetEditor.property.tooltip.mapItem = Clave: {key}
+assetEditor.property.tooltip.inheritedProperty = Heredado de {asset} => {value}
+assetEditor.property.tooltip.listEntries = {count} Entradas de Lista
+assetEditor.property.tooltip.objectEntries = {count} Entradas de Objeto
+
+assetEditor.configEditor.button.collapseAll = Colapsar Todo
+assetEditor.configEditor.button.expandAll = Expandir Todo
+assetEditor.configEditor.button.showDefinedProperties = Alternar: Mostrar Solo Propiedades Definidas
+assetEditor.configEditor.button.quickInspect = Inspección Rápida
+
+assetEditor.sourceEditor.apply = Aplicar Cambios
+assetEditor.sourceEditor.discard = Descartar Cambios
+assetEditor.sourceEditor.unsavedChangesModal.title = Cambios Sin Guardar
+assetEditor.sourceEditor.unsavedChangesModal.text = Hay cambios sin guardar en el editor de código. ¿Seguro que quieres continuar?
+assetEditor.sourceEditor.unsavedChangesModal.discardChanges = Descartar Cambios
+
+assetEditor.assetSelector.findAsset = Buscar Asset...
+
+assetEditor.fileSelector.placeholder = Seleccionar un Archivo
+assetEditor.fileSelector.filesSelected = {count} Archivos Seleccionados
+assetEditor.fileSelector.findFile = Buscar Archivo...
+assetEditor.fileSelector.createDirectory = Crear Carpeta
+assetEditor.fileSelector.newDirectoryNamePlaceholder = Nombre de Carpeta Nueva...
+
+assetEditor.timelineEditor.insertAt = Insertar valor en {hour}
+assetEditor.timelineEditor.updateAt = Hora: {hour}\n\
+\n\
+Clic derecho para eliminar
+
+assetEditor.modal.applyChangesLocally = También aplicar cambio localmente
+
+assetEditor.deleteAssetModal.title = ¿Eliminar Asset?
+assetEditor.deleteAssetModal.text = ¿Seguro que quieres eliminar "{assetId}"?
+assetEditor.deleteAssetModal.confirmButton = Eliminar
+
+assetEditor.deleteDirectoryModal.title = ¿Eliminar Carpeta?
+assetEditor.deleteDirectoryModal.text = ¿Seguro que quieres eliminar "{path}"?
+assetEditor.deleteDirectoryModal.confirmButton = Eliminar
+
+assetEditor.keyModal.renameTitle = Renombrar Clave
+assetEditor.keyModal.insertTitle = Insertar Clave
+assetEditor.keyModal.renameButton = Renombrar
+assetEditor.keyModal.insertButton = Insertar
+assetEditor.keyModal.errors.existingKey = ¡Ya existe una entrada con esta clave!
+assetEditor.keyModal.errors.invalidProperty = Propiedad inválida
+assetEditor.keyModal.errors.fieldEmpty = ¡Escribe una nueva clave!
+
+assetEditor.iconExporterModal.export = Guardar Icono
+assetEditor.iconExporterModal.reset = Restablecer a Valores por Defecto
+assetEditor.iconExporterModal.previewZoom = Zoom de Vista Previa
+assetEditor.iconExporterModal.rotationX = Rotación X
+assetEditor.iconExporterModal.rotationY = Rotación Y
+assetEditor.iconExporterModal.rotationZ = Rotación Z
+assetEditor.iconExporterModal.translationX = Posición X
+assetEditor.iconExporterModal.translationY = Posición Y
+assetEditor.iconExporterModal.scale = Escala
+assetEditor.iconExporterModal.errors.invalidConfig = Este elemento no está configurado correctamente para renderizar una vista previa
+
+assetEditor.renameModal.titleAsset = Renombrar Asset
+assetEditor.renameModal.titleFolder = Renombrar Carpeta
+assetEditor.renameModal.renameButton = Renombrar
+assetEditor.renameModal.newId = Nuevo Id
+assetEditor.renameModal.newName = Nuevo Nombre
+assetEditor.renameModal.errors.invalidId = Escribe un id válido. Un ID solo puede contener letras y números, así como _ para marcar ciertas categorías de ids.
+assetEditor.renameModal.warning = Advertencia: Renombrar un asset no cambiará las referencias a él en otros archivos JSON. Esta acción podría romper otros assets.
+
+assetEditor.idValidation.empty = El campo id no puede estar vacío
+assetEditor.idValidation.minLength = Un id debe consistir en al menos {count} caracteres
+assetEditor.idValidation.maxLength = Un id no puede consistir en más de {count} caracteres
+assetEditor.idValidation.onlyLettersAndDigits = Un id solo puede contener letras y dígitos
+assetEditor.idValidation.firstUppercase = La primera letra de un id o después de un guion bajo debe ser mayúscula
+assetEditor.idValidation.firstLetter = El primer carácter de un id o después de un guion bajo debe ser una letra
+assetEditor.idValidation.underscoreEmpty = Un id no puede comenzar o terminar con un guion bajo y un guion bajo no puede ser seguido por otro guion bajo
+
+assetEditor.createAssetModal.title = Crear nuevo asset {assetType}
+assetEditor.createAssetModal.assetPack = Paquete de Assets
+assetEditor.createAssetModal.assetType = Tipo de Asset
+assetEditor.createAssetModal.folder = Carpeta
+assetEditor.createAssetModal.assetId = ID Único de Asset
+assetEditor.createAssetModal.assetIdHelp = Caracteres permitidos: A-Z 0-9 _\\
+Ejemplos: Wood_Ash_Roots, Zone3_Cloudy_Medium, Battleaxe_Swing_Left
+assetEditor.createAssetModal.copyAsset = Copiar Asset
+assetEditor.createAssetModal.tab.properties = Propiedades
+assetEditor.createAssetModal.tab.source = Código
+assetEditor.createAssetModal.createButton = Crear
+assetEditor.createAssetModal.assetPackDropdown.noEntries = Primero crea un nuevo Paquete de Assets
+assetEditor.createAssetModal.errors.existingId = ¡Ya existe un asset con este id!
+assetEditor.createAssetModal.errors.invalidAssetType = Tipo de asset inválido
+assetEditor.createAssetModal.errors.noAssetPackSelected = Debe seleccionarse un paquete de assets para crear el asset
+
+assetEditor.exportModal.title = Assets Editados Recientemente
+assetEditor.exportModal.deselectAllButton = Deseleccionar Todo
+assetEditor.exportModal.selectAllButton = Seleccionar Todo
+assetEditor.exportModal.exportButton = Exportar Selección
+assetEditor.exportModal.launcherAssetsWarning = ¡Los assets no se pueden exportar cuando se usan assets del launcher!
+assetEditor.exportModal.discardChangesModal.title = ¿Descartar Cambios?
+assetEditor.exportModal.discardChangesModal.text = Descartar cambios de {assetId} ({assetType})
+assetEditor.exportModal.discardChangesModal.confirmButton = Descartar Cambios
+assetEditor.exportModal.discardChangesCheckBox = Descartar cambios en el servidor después de exportar
+assetEditor.exportModal.discardChangesCheckBoxDescription = Si esta opción está activa, el estado original de los assets seleccionados se restaurará en el servidor cargando estos assets desde la carpeta de assets nuevamente. Esto es útil cuando el trabajo en ciertos assets está completo y listo para ser enviado a un repositorio, ya que estos archivos se eliminarán de esta lista. Si el servidor y el cliente comparten el mismo directorio de assets (por ejemplo, en Singleplayer), entonces esta opción solo elimina estas entradas de la lista anterior.
+assetEditor.exportModal.discardButtonTooltip = Descartar Cambios
+assetEditor.exportModal.columns.file = Archivo
+assetEditor.exportModal.columns.lastChangeDate = Último Cambio
+assetEditor.exportModal.columns.lastChangeUsername = Por
+assetEditor.exportModal.tooltips.deleted = El asset fue eliminado
+assetEditor.exportModal.tooltips.new = El asset fue creado
+assetEditor.exportModal.tooltips.renamed = El asset fue renombrado desde {oldPath}
+assetEditor.exportModal.tooltips.changed = El asset fue modificado
+
+assetEditor.filterModal.title = Filtrar por tipos de assets
+assetEditor.filterModal.searchPlaceholder = Buscar Tipos de Assets
+
+assetEditor.iconMassExportModal.title = Exportación Masiva de Iconos de Items
+assetEditor.iconMassExportModal.startButton = Iniciar Exportación
+assetEditor.iconMassExportModal.statusLabel = Estado:
+assetEditor.iconMassExportModal.iconSize = Tamaño de Icono
+assetEditor.iconMassExportModal.starting = Iniciando...
+assetEditor.iconMassExportModal.status = {completeCount}/{totalCount} – {percentage}% - {failedCount} Fallidos - {skippedCount} Omitidos
+
+assetEditor.errors.invalidAssetsDirectory = Un directorio de assets válido debe contener una carpeta Server y Common
+assetEditor.errors.failedToFetchAsset = Error al obtener el asset "{path}"
+assetEditor.errors.failedToFetchParent = Ocurrió un error al obtener un asset padre
+assetEditor.errors.recursiveParent = El asset no se pudo cargar porque algunos assets padre se están referenciando entre sí (dependencia cíclica)
+assetEditor.errors.errorOccurredFetching = Ocurrió un error al obtener este asset
+assetEditor.errors.assetNotFound = Este asset no existe
+assetEditor.errors.unknownAssetType = Tipo de asset desconocido "{assetType}"
+assetEditor.errors.fileFormatNotSupported = Este formato de archivo no es compatible
+assetEditor.errors.invalidJson = JSON inválido
+assetEditor.errors.invalidAssetType = Tipo de asset inválido
+assetEditor.errors.missingId = Escribe un id
+assetEditor.errors.failedExportErrors = No se pudieron exportar los assets porque algunos contienen errores de validación
+assetEditor.errors.failedToSetupAssetTypes = Error al configurar los tipos de assets
+assetEditor.errors.failedToLoadAssetFiles = Error al cargar los archivos de assets
+assetEditor.errors.failedToLoadCommonAssetFiles = Error al cargar los archivos de assets comunes
+assetEditor.errors.failedToRenameAsset = Error al renombrar el asset
+assetEditor.errors.failedToDeleteAsset = Error al eliminar el asset
+assetEditor.errors.failedToCreateAsset = Error al crear el asset
+assetEditor.errors.assetTypeNotSetupForEditor = Este tipo de asset no está configurado para ser editado desde la interfaz del editor
+assetEditor.errors.createDirectoryInvalidPath = Error al crear el directorio porque no está dentro del directorio de assets
+assetEditor.errors.createDirectoryExists = Error al crear el directorio porque ya existe
+assetEditor.errors.createDirectoryOther = Error al crear el directorio
+assetEditor.errors.renameDirectoryInvalidPath = Error al renombrar el directorio porque no está dentro del directorio de assets
+assetEditor.errors.renameDirectoryExists = Error al renombrar el directorio porque ya existe un directorio con el mismo nombre
+assetEditor.errors.renameDirectoryMissing = Error al renombrar el directorio porque el directorio a renombrar no existe
+assetEditor.errors.renameDirectoryOther = Error al renombrar el directorio
+assetEditor.errors.deleteDirectoryInvalidPath = Error al eliminar el directorio porque no está dentro del directorio de assets
+assetEditor.errors.deleteDirectoryMissing = Error al eliminar el directorio porque el directorio no existe
+assetEditor.errors.deleteDirectoryOther = Error al eliminar el directorio
+assetEditor.errors.directoryInvalidCharacters = Los nombres de directorio no pueden incluir caracteres como \ o /
+assetEditor.errors.exportInProgress = Una exportación todavía está en progreso
+assetEditor.errors.cannotRevealUnexportedAsset = No se puede mostrar el archivo en el explorador/finder porque el archivo aún no ha sido exportado.
+assetEditor.errors.cannotPasteWrongType = No se puede pegar el valor: tipo inválido
+
+assetEditor.messages.assetExport.success = {count} assets han sido guardados
+assetEditor.messages.assetExport.none = No se han guardado assets
+assetEditor.messages.assetExport.errors = Error al guardar los assets porque algunos contienen errores
+assetEditor.messages.assetExport.failedSaving = Error al guardar los assets
+assetEditor.messages.undoStackEmpty = Nada que deshacer
+assetEditor.messages.redoStackEmpty = Nada que rehacer
+assetEditor.messages.directoryDeleted = El directorio fue eliminado exitosamente
+assetEditor.messages.directoryCreated = El directorio fue creado exitosamente
+
+assetEditor.unexportedAssetsModal.quitTitle = ¿Cerrar Cliente?
+assetEditor.unexportedAssetsModal.continueTitle = ¿Continuar?
+assetEditor.unexportedAssetsModal.text = Hay cambios sin exportar en el editor de assets.
+assetEditor.unexportedAssetsModal.quitButton = Cerrar de Todos Modos
+assetEditor.unexportedAssetsModal.continueButton = Continuar de Todos Modos
+
+assetEditor.diagnosticsTooltip.errors = Errores:
+assetEditor.diagnosticsTooltip.warnings = Advertencias:
+assetEditor.diagnosticsTooltip.hasChildErrors = Algunas propiedades hijas contienen errores.
+assetEditor.diagnosticsTooltip.hasChildWarnings = Algunas propiedades hijas contienen advertencias.
+
+assetEditor.configEditor.errors.failedToLoad = Error al cargar el editor. Consulta el registro para más detalles
+assetEditor.configEditor.showAllProperties = Mostrar Todas las Propiedades
+
+assetEditor.tabs.popup.close = Cerrar
+assetEditor.tabs.popup.closeAll = Cerrar Todo
+assetEditor.tabs.popup.copyId = Copiar ID
+
+assetEditor.weatherDaytimeBar.togglePauseTime = Pausar/Continuar tiempo
+assetEditor.weatherDaytimeBar.previousDay = Establecer al día anterior
+assetEditor.weatherDaytimeBar.nextDay = Establecer al día siguiente
+assetEditor.weatherDaytimeBar.lockTimeAndWeather = Haz clic para alternar mantener el clima y tiempo actuales incluso después de salir del editor de assets
+assetEditor.weatherDaytimeBar.currentDay = Día {day, number}
+
+assetEditor.initializeButton.inactive = Inicializar objeto
+assetEditor.initializeButton.active = Eliminar objeto
+
+assetEditor.fileSaveStatus.Saved = Cambios Guardados
+assetEditor.fileSaveStatus.Saving = Guardando Cambios...
+assetEditor.fileSaveStatus.Unsaved = Cambios Sin Guardar
+
+assetEditor.options.title = Opciones
+assetEditor.options.disconnect = Desconectar del servidor
+assetEditor.options.exportItemIcons = Exportar Iconos de Items
+assetEditor.options.settings = Configuración
+
+assetEditor.tabs.tooltip = Asset {type}\n\
+\n\
+Paquete: {pack}
+
+assetEditor.packModal.title.edit = Editar Paquete
+assetEditor.packModal.title.add = Añadir Paquete
+assetEditor.packModal.readOnlyMessage = Este paquete es de solo lectura y no se puede editar.
+assetEditor.packModal.editModeNote = Cambiar el Nombre o Grupo de un paquete de assets solo tendrá efecto después de reiniciar el servidor.
+assetEditor.packModal.identifierChangeWarning = ADVERTENCIA: Estás cambiando el identificador del paquete (Nombre o Grupo). Este cambio tendrá efecto inmediatamente pero puede causar comportamiento inesperado en tiempo de ejecución. Los assets que referencian este paquete pueden romperse hasta que se reinicie el servidor.
+assetEditor.packModal.field.name = Nombre
+assetEditor.packModal.field.name.placeholder = Nombre del paquete (un identificador único para el paquete)
+assetEditor.packModal.field.group = Grupo
+assetEditor.packModal.field.group.placeholder = Grupo del paquete (ej. Tu Nombre)
+assetEditor.packModal.field.version = Versión
+assetEditor.packModal.field.version.placeholder = 1.0.0 (semver)
+assetEditor.packModal.field.website = Sitio Web
+assetEditor.packModal.field.website.placeholder = URL del sitio web (opcional)
+assetEditor.packModal.field.description = Descripción
+assetEditor.packModal.field.description.placeholder = Descripción del paquete (opcional)
+assetEditor.packModal.field.authors = Autores
+assetEditor.packModal.authors.add = + Añadir
+assetEditor.packModal.authors.empty = No se han añadido autores
+assetEditor.packModal.authors.entry = Autor
+assetEditor.packModal.authors.name.placeholder = Nombre
+assetEditor.packModal.authors.email.placeholder = Email (opcional)
+assetEditor.packModal.authors.url.placeholder = URL (opcional)
+assetEditor.packModal.button.save = Guardar
+assetEditor.packModal.errors.nameRequired = El nombre del paquete es requerido
+assetEditor.packModal.errors.groupRequired = El grupo del paquete es requerido
+assetEditor.packModal.errors.versionRequired = La versión es requerida
+assetEditor.packModal.errors.versionInvalid = Formato de versión inválido. Usa versionado semántico (ej., 1.0.0, 2.1.3-beta, 1.0.0+build123)
+
+assetEditor.readOnlyAssetBar.message = Este asset es de solo lectura y no se puede editar, ya que el paquete de assets es de solo lectura.
+assetEditor.readOnlyAssetBar.overrideButton = Anular Asset
+assetEditor.readOnlyAssetBar.tooltip = Este asset no se puede editar porque el paquete de assets en el que está es de solo lectura.\n\
+\n\
+Los paquetes de assets comprimidos no se pueden editar, solo los paquetes de assets basados en directorios se pueden editar.\n\
+\n\
+Puedes anular assets a través de un paquete de assets personalizado.
+
+assetEditor.inheritanceWarning.message = Advertencia: Este asset tiene un Padre y la herencia aún no es compatible en el editor de propiedades.
+assetEditor.inheritanceWarning.tooltip = Este asset está heredando propiedades de otro asset (especificado en la propiedad "Parent").\n\n\
+El editor de propiedades aún no soporta completamente la herencia y solo mostrará las propiedades definidas en este asset. \n\n\
+Las propiedades que usan un valor del asset padre están marcadas con un *.
+
+assetEditor.managePacksMenu.editPack = Editar Paquete
+assetEditor.managePacksMenu.addPack = Añadir Paquete
+assetEditor.managePacksMenu.removePack = Eliminar Paquete
+
+assetEditor.confirmationModal.typeToConfirm = Escribe "{value}" para confirmar:
+
+assetEditor.deletePackModal.title = ¿Eliminar Paquete de Assets?
+assetEditor.deletePackModal.text = ¿Seguro que quieres eliminar el paquete de assets "{packId}"?\n\
+\n\
+ADVERTENCIA: ¡Esta es una operación PELIGROSA!\n\
+\n\
+• Todos los assets dentro de este paquete serán eliminados permanentemente\n\
+• Eliminar un paquete de assets en tiempo de ejecución puede llevar a comportamiento inesperado, fallos o corrupción de datos\n\
+• Cualquier referencia a assets en este paquete desde otros paquetes se romperá\n\
+• Esta acción no se puede deshacer\n\
+\n\
+Solo procede si entiendes completamente las consecuencias.
+assetEditor.deletePackModal.confirmButton = Eliminar Paquete
+
+assetEditor.newAssetButton.readOnlyPackTooltip = No puedes crear nuevos assets porque el paquete de assets seleccionado es de solo lectura.
+# === auth ===
+auth.sessionExpired.title = Sesión Expirada
+auth.sessionExpired.message = No se pudo renovar tu sesión. Ahora estás en modo sin conexión.\n\nPuedes seguir jugando, pero no podrás unirte a servidores ni crear nuevos mundos hasta que reinicies el juego.
+# === bench ===
+bench.Furniture_Bench = Banco de Trabajo de Muebles
+bench.Builders = Banco de Trabajo del Constructor
+bench.Armor_Bench = Banco de Trabajo de Armaduras
+bench.Weapon_Bench = Yunque del Herrero
+bench.Workbench = Banco de Trabajo
+bench.Farmingbench = Banco de Trabajo del Granjero
+bench.Farmingbench_old = Banco de Trabajo del Granjero (Antiguo)
+bench.Cookingbench = Estufa del Chef
+bench.Loombench = Telar
+bench.Armory = Forja
+bench.Fieldcraft = Artesanía de Campo
+bench.Arcanebench = Banco de Trabajo del Arcanista
+bench.Alchemybench = Banco de Trabajo del Alquimista
+bench.Template = Plantilla
+bench.ArmorBench = Banco de Trabajo de Armaduras
+bench.Architectsbench = Banco de Trabajo del Arquitecto
+bench.Fieldcraft_Old = Artesanía de Campo (Antigua)
+
+# === benchCategories ===
+benchCategories.Furniture_Beds = Camas
+benchCategories.Furniture_Misc = Varios
+benchCategories.Furniture_Gothic = Gótico
+benchCategories.Furniture_Lighting = Iluminación
+benchCategories.Furniture_Pottery = Cerámica
+benchCategories.Furniture_Textiles = Textiles
+benchCategories.Furniture_Storage = Almacenamiento
+benchCategories.Furniture_Statues = Estatuas
+benchCategories.Furniture_Seasonal = Estacional
+benchCategories.Stairs = Escaleras
+benchCategories.Ornate = Ornamentado
+benchCategories.Sign = Letrero
+benchCategories.Roof = Techo
+benchCategories.Decorative = Decorativo
+benchCategories.Wardrobe = Armario
+benchCategories.Wall = Pared
+benchCategories.Pillar = Pilar
+benchCategories.Shelf = Estante
+benchCategories.Bricks = Ladrillos
+benchCategories.Trapdoor = Trampilla
+benchCategories.Gate = Puerta
+benchCategories.Smooth = Liso
+benchCategories.Structural-Rock = Roca Estructural
+benchCategories.Platform = Plataforma
+benchCategories.Window = Ventana
+benchCategories.Beam = Viga
+benchCategories.SmoothHalfSlab = Media Losa Lisa
+benchCategories.HalfSlab = Media Losa
+benchCategories.Table = Mesa
+benchCategories.Stool = Taburete
+benchCategories.Chair = Silla
+benchCategories.Door = Puerta
+benchCategories.Ladder = Escalera
+benchCategories.Armor_Hands = Manos
+benchCategories.Armor_Legs = Piernas
+benchCategories.Armor_Head = Cabeza
+benchCategories.Armor_Chest = Pecho
+benchCategories.Weapon_Shield = Escudo
+benchCategories.Weapon_Daggers = Dagas
+benchCategories.Weapon_Sword = Espada
+benchCategories.Weapon_Bow = Arco
+benchCategories.Weapon_Club = Garrote
+benchCategories.Weapon_Axe = Hacha
+benchCategories.Weapon_Mace = Mazo
+benchCategories.Weapon_Battleaxe = Hacha de Batalla
+benchCategories.Weapon_Longsword = Espada Larga
+benchCategories.Workbench_Tools = Herramientas
+benchCategories.Workbench_Weapons = Armas
+benchCategories.Workbench_Tinkering = Reparación
+benchCategories.Workbench_Crafting = Fabricación
+benchCategories.Workbench_Farming = Agricultura
+benchCategories.Seeds = Semillas
+benchCategories.Other = Otro
+benchCategories.Saplings = Brotes
+benchCategories.All = Todo
+benchCategories.Prepared = Preparado
+benchCategories.Baked = Horneado
+benchCategories.Weapons = Armas
+benchCategories.Tools = Herramientas
+benchCategories.Arcane_Misc = Varios
+benchCategories.Arcane_Portals = Portales
+benchCategories.Alchemy_Potions = Pociones
+benchCategories.Alchemy_Bombs = Bombas
+benchCategories.Template = Plantilla
+# === builderTools ===
+builderTools.name = Herramientas de Construcción
+builderTools.selectTool = Seleccionar Herramienta
+builderTools.useTool = Usar Herramienta
+builderTools.canNotUse = ¡No se pueden usar las herramientas de construcción fuera del modo Creativo!
+
+builderTools.selectATool = Haz clic izquierdo en una herramienta de construcción en tu inventario o barra de acceso rápido para configurarla.
+builderTools.noToolSettings = Esta herramienta no requiere configuración.
+
+builderTools.favorites.nameTitle = Nombre de Herramienta Favorita
+builderTools.favorites.nameDescription = Escribe un nombre para esta herramienta favorita
+
+builderTools.settings.ToolReachDistance.name = Distancia de Alcance de Herramienta
+builderTools.settings.ToolReachDistance.description = Establece la distancia de alcance máxima (o fija) para usar con las herramientas
+builderTools.settings.ToolDelayMin.name = Retraso Mínimo de Herramienta
+builderTools.settings.ToolDelayMin.description = Establece el retraso mínimo (en ms) permitido entre cada uso de herramienta
+builderTools.settings.EnableBrushShapeRendering.name = Renderizado de Forma de Pincel
+builderTools.settings.EnableBrushShapeRendering.description = Alterna el renderizado del pincel entre forma de bloque y wireframe estándar
+builderTools.settings.BrushOpacity.name = Opacidad del Pincel
+builderTools.settings.BrushOpacity.description = Ajusta la opacidad de las herramientas de pincel renderizadas
+builderTools.settings.SelectionOpacity.name = Opacidad de Selección
+builderTools.settings.SelectionOpacity.description = Ajusta la opacidad de la herramienta de selección renderizada
+builderTools.settings.SelectionPanelOpacity.name = Opacidad del Panel de Selección
+builderTools.settings.SelectionPanelOpacity.description = Ajusta la opacidad de los paneles de herramienta de selección arrastrables
+builderTools.settings.FlightInertia.name = Inercia de Vuelo
+builderTools.settings.FlightInertia.description = Añade impulso y desaceleración gradual al vuelo creativo (0 = parada instantánea, 100 = deriva máxima)
+builderTools.settings.FlightMode.name = Modo de Vuelo
+builderTools.settings.FlightMode.description = Elige entre flotar en su lugar o volar hacia la dirección de la cámara
+builderTools.settings.DisplayLegend.name = Mostrar Leyenda
+builderTools.settings.DisplayLegend.description = Muestra u oculta el panel de leyenda de herramientas de construcción con pistas de control
+builderTools.settings.NoClip.name = Sin Colisión
+builderTools.settings.NoClip.description = Desactiva la detección de colisiones al volar, permitiéndote atravesar bloques
+builderTools.settings.AirPlacement.name = Colocación en el Aire
+builderTools.settings.AirPlacement.description = Permite colocar bloques en el aire a distancia sin requerir soporte
+builderTools.settings.AllowNPCDetection.name = Permitir Detección de NPC
+builderTools.settings.AllowNPCDetection.description = Si está activado, los NPCs podrán detectarte y reaccionar a ti aunque estés en modo Creativo
+builderTools.settings.RespondToHit.name = Responder al Golpe
+builderTools.settings.RespondToHit.description = Si está activado, podrás recibir retroceso y otros efectos de golpe aunque seas invencible en modo Creativo
+builderTools.settings.BrushShapeRendering.name = Renderizado de Bloque de Pincel
+builderTools.settings.BrushShapeRendering.description = Alterna el renderizado de vista previa del pincel entre wireframe y estilo de bloque
+builderTools.settings.FlightSpeedMultiplier.description = Ajusta la velocidad de vuelo y movimiento
+builderTools.settings.BrushSoundsEnabled.description = Activar o desactivar efectos de sonido al usar herramientas de pincel
+builderTools.settings.BrushSoundVolume.description = Ajusta el volumen de los efectos de sonido de las herramientas de pincel
+builderTools.settings.HideHud.description = Ocultar todos los elementos del HUD
+builderTools.settings.HideHotbar.description = Ocultar la barra de acceso rápido mientras estás en modo Creativo
+builderTools.settings.HideCompass.description = Ocultar la brújula mientras estás en modo Creativo
+builderTools.settings.HideNotifications.description = Ocultar las notificaciones mientras estás en modo Creativo
+builderTools.settings.HideChat.description = Ocultar la ventana de chat mientras estás en modo Creativo
+builderTools.settings.HideHeldItem.description = Ocultar el item en tu mano mientras estás en modo Creativo
+builderTools.settings.ShowEntityMarkers.description = Mostrar marcadores de entidades mientras estás en modo Creativo
+builderTools.settings.Fullbright.description = Activar modo fullbright, haciendo que todos los bloques estén completamente iluminados independientemente del nivel de luz
+
+builderTools.panel.settings = Configuración
+builderTools.panel.brushes = Pinceles
+builderTools.panel.brushSettings = Pinceles
+builderTools.panel.generalSettings = Configuración General
+builderTools.panel.maskSettings = Configuración de Máscara
+builderTools.panel.quickSettings = Configuración
+builderTools.quickSettings.title = Configuración Rápida del Modo Creativo
+builderTools.panel.clearSelection = Limpiar selección
+builderTools.panel.enableEmptyFilter = Habilitar filtro 'Vacío'
+builderTools.panel.invertEntireMask = Invertir máscara completa
+builderTools.panel.useCustomMaskCommandEntry = Usar entrada de comando de máscara personalizada
+
+builderTools.replace.materialsToReplace = [TMP] Materiales a reemplazar:
+builderTools.replace.replaceWith = [TMP] Reemplazar con:
+
+builderTools.legend.title = Leyenda
+builderTools.legend.pickMaterial = Seleccionar material
+builderTools.legend.setMask = Establecer como máscara
+builderTools.legend.addMask = Añadir a máscara
+builderTools.legend.changeHeight = Cambiar altura de forma
+builderTools.legend.changeWidth = Cambiar ancho de forma
+builderTools.legend.favoriteMaterials = Materiales favoritos
+builderTools.legend.selectedMaterial = Material seleccionado
+builderTools.legend.shiftFasterChange = Mantén Shift para cambios más rápidos
+builderTools.legend.undo = Deshacer
+builderTools.legend.redo = Rehacer
+builderTools.legend.addRemoveFavorite = Añadir/eliminar material favorito
+builderTools.legend.alt = Alt +
+builderTools.legend.shiftalt = Shift + Alt +
+builderTools.legend.shift = Shift +
+
+builderTools.legend.PaintBrush.Page1.Title = Pinceles Básicos
+builderTools.legend.PaintBrush.Page1.Description = Con la Herramienta de Pincel puedes colocar y eliminar bloques en diferentes formas, tamaños y materiales
+builderTools.legend.PaintBrush.Page1.DestroyBlocks = Destruir bloques donde estás apuntando
+builderTools.legend.PaintBrush.Page1.PlaceBlocks = Colocar bloques donde estás apuntando, según el material que hayas establecido
+builderTools.legend.PaintBrush.Page1.SelectTargetMaterial = Seleccionar material objetivo
+builderTools.legend.PaintBrush.Page1.AddTargetMaterial = Añadir material objetivo como multi-material
+builderTools.legend.PaintBrush.Page1.UndoLastBrush = Deshacer última acción de pincel
+builderTools.legend.PaintBrush.Page1.RedoLastUndo = Rehacer última acción deshecha
+builderTools.legend.PaintBrush.Page1.EditInventoryProperties = Editar materiales, tamaño, forma y otras propiedades desde el inventario
+builderTools.legend.PaintBrush.Page1.AirPlacementTitle = Colocación en el Aire
+builderTools.legend.PaintBrush.Page1.AirPlacementHotkey = Alternar modo de objetivo de Colocación en el Aire
+builderTools.legend.PaintBrush.Page1.AirPlacementDistanceChange = Cambiar distancia de colocación en el aire
+builderTools.legend.PaintBrush.Page2.Title = Bloqueo de Eje y Enmascaramiento
+builderTools.legend.PaintBrush.Page2.AxisLock = Bloqueo de Eje
+builderTools.legend.PaintBrush.Page2.AxisLockDescription = Permite pegar el pincel a una superficie plana, movible y rotable. Los siguientes atajos te permiten mostrar, editar y salir del modo de superficie.
+builderTools.legend.PaintBrush.Page2.ShowSurfaceMoveTool = Mostrar Herramienta de Movimiento de Superficie
+builderTools.legend.PaintBrush.Page2.ShowSurfaceRotationTool = Mostrar Herramienta de Rotación de Superficie
+builderTools.legend.PaintBrush.Page2.UseBrush = Usar Pincel
+builderTools.legend.PaintBrush.Page2.ExitAxisLockMode = Salir del modo Bloqueo de Eje
+builderTools.legend.PaintBrush.Page2.BlockMasking = Enmascaramiento de Bloques
+builderTools.legend.PaintBrush.Page2.BlockMaskingDescription = Permite establecer materiales en el pincel que limitan los cambios solo a bloques que coinciden con esos materiales
+builderTools.legend.PaintBrush.Page2.BrushMenuMaskingTab = Pestaña de Enmascaramiento del Menú de Pincel
+builderTools.legend.PaintBrush.Page2.MaskConfigDescription = Haz clic en el icono del lápiz en la esquina superior derecha para cambiar al panel 'Configuración de Máscara'. Allí puedes crear máscaras más complejas usando items del inventario. Pasa el cursor sobre los términos en el panel de la UI para más información.
+builderTools.legend.PaintBrush.Page3.Title = Pinceles Programables / Colocación en el Aire
+builderTools.legend.PaintBrush.Page3.Description = Pinceles Programables\n\
+Puedes crear lógica personalizada de colocación de bloques usando comandos y assets como "River Brush", "Mountain Brush", ¡y cualquier otro pincel que puedas imaginar!
+builderTools.legend.PaintBrush.Page3.CreateBrushesDescription = Para crear tus propios pinceles, echa un vistazo a los ejemplos en el directorio Assets/MacroCommands/Brushes/ en los assets. Usa el comando /help en el juego para aprender más sobre cada operación de configuración de pincel disponible. También tendrás que crear un item de Pincel; busca en el directorio Assets/Server/Item/Items/EditorTool/ScriptedBrushes/ para ver ejemplos de estos items.
+builderTools.legend.PaintBrush.Page3.TestingBrushesTitle = Probar Pinceles de Desarrollo
+builderTools.legend.PaintBrush.Page3.TestingBrushesDescription = Usa '/sb load' para abrir una UI y navegar por todos los pinceles programados disponibles, o '/sb load <nombre>' para cargar un pincel específico directamente. Esto te permite probar pinceles sin necesidad de crear un item primero. Usa '/sb clear' para desactivar cuando termines.
+
+builderTools.legend.LineBrush.Page1.Title = Pincel de Línea
+builderTools.legend.LineBrush.Page1.Description = Permite construir líneas rectas de bloques
+builderTools.legend.LineBrush.Page1.StartOrAddPoint = Iniciar o añadir punto a la línea
+builderTools.legend.LineBrush.Page1.CancelLine = Cancelar Línea
+builderTools.legend.LineBrush.Page1.SnapToAngles = Mantén para habilitar el ajuste a diferentes ángulos de 45°
+builderTools.legend.LineBrush.Page1.EditInventoryProperties = Editar materiales, tamaño y otras propiedades desde el inventario
+
+builderTools.legend.MachinimaTool.Page1.Title = Empezando
+builderTools.legend.MachinimaTool.Page1.Description = ¡Crea animaciones con fotogramas clave usando actores, cámaras, partículas, sonidos y más! Perfecto para cinemáticas y escenas de corte.
+builderTools.legend.MachinimaTool.Page1.OpensMenu = Abrir UI del Editor de Machinima
+builderTools.legend.MachinimaTool.Page1.BaseCommand = Comando base para todas las operaciones de machinima
+builderTools.legend.MachinimaTool.Page1.Scenes = Escenas\n\
+Una Escena es un contenedor para tu machinima. Almacena todos los actores, fotogramas clave y configuraciones.
+builderTools.legend.MachinimaTool.Page1.CreatingFirstScene = Crear tu primera Escena\n\
+1. Encuentra un buen lugar para tu machinima\n\
+2. Abre el Menú de Machinima\n\
+3. Haz clic en el icono + para crear una nueva Escena\n\
+4. ¡Añade tu primer Actor!
+builderTools.legend.MachinimaTool.Page1.Actors = Actores\n\
+Un Actor es un objeto animable con fotogramas clave. Consulta la siguiente página para los tipos de actores.
+builderTools.legend.MachinimaTool.Page1.AddingCameraActor = Añadir un Actor de Cámara\n\
+1. Posiciónate donde quieras la cámara\n\
+2. Abre el Menú de Machinima\n\
+3. Haz clic en el icono + debajo de la lista de escenas\n\
+4. Selecciona "Camera" del menú desplegable\n\
+5. ¡Ahora puedes hacer clic en la cámara para reposicionarla y presionar C para alternar la vista de la cámara!
+
+builderTools.legend.MachinimaTool.Page2.Title = Tipos de Actores
+builderTools.legend.MachinimaTool.Page2.Description = Cada tipo de actor tiene su función en tu machinima. Son objetos animables con los que puedes controlar posición, rotación y otros valores. Añade actores desde el Menú de Machinima
+builderTools.legend.MachinimaTool.Page2.CameraHeader = Cámara
+builderTools.legend.MachinimaTool.Page2.CameraDesc = Permite mover una cámara a lo largo de caminos y animar configuraciones como FOV y velocidad.
+builderTools.legend.MachinimaTool.Page2.EntityHeader = Entidad
+builderTools.legend.MachinimaTool.Page2.EntityDesc = Personajes animados con modelos. Incluye rotación de cuerpo/cabeza y eventos de animación.
+builderTools.legend.MachinimaTool.Page2.PlayerHeader = Jugador
+builderTools.legend.MachinimaTool.Page2.PlayerDesc = Similar a Entidad, referencia al jugador local.
+builderTools.legend.MachinimaTool.Page2.ReferenceHeader = Referencia
+builderTools.legend.MachinimaTool.Page2.ReferenceDesc = Puntos de marcador invisibles. Útiles para apuntar y como posiciones de referencia. Permite establecer objetivos de cámara para seguir estos puntos.
+builderTools.legend.MachinimaTool.Page2.ItemHeader = Item
+builderTools.legend.MachinimaTool.Page2.ItemDesc = Muestra items en el mundo. Puede ser posicionado y animado.
+builderTools.legend.MachinimaTool.Page2.AddActorCommand = Comando: .mach actor add [tipo] [nombre]\n\
+Tipos: camera, entity, player, ref, item
+
+builderTools.legend.MachinimaTool.Page3.Title = Controles de Reproducción
+builderTools.legend.MachinimaTool.Page3.Description = Los controles de reproducción te permiten previsualizar tu escena animando todos los actores a lo largo de sus caminos de fotogramas clave. Úsalos para navegar por el tiempo, saltar entre fotogramas clave y probar tus animaciones. Cada fotograma actualizará todos los actores siguiendo sus caminos de fotogramas clave y ejecutando las animaciones.
+builderTools.legend.MachinimaTool.Page3.TogglePause = Alternar Reproducir / Pausar
+builderTools.legend.MachinimaTool.Page3.ContinuousPlayback = Alternar Reproducción Continua (bucles)
+builderTools.legend.MachinimaTool.Page3.AutoRestart = Alternar Reinicio Automático al final de la escena
+builderTools.legend.MachinimaTool.Page3.RestartScene = Reiniciar Escena desde el principio
+builderTools.legend.MachinimaTool.Page3.EndScene = Saltar al fotograma final
+builderTools.legend.MachinimaTool.Page3.NavigationTitle = Navegación de Fotogramas:
+builderTools.legend.MachinimaTool.Page3.FrameScrub = Navegar a través de fotogramas (mantén para continuo)
+builderTools.legend.MachinimaTool.Page3.JumpKeyframe = Saltar al punto de fotograma clave anterior / siguiente
+builderTools.legend.MachinimaTool.Page3.SpeedModifiers = Mantén SHIFT para velocidad 2x, ALT para velocidad 0.5x
+
+builderTools.legend.MachinimaTool.Page4.Title = Edición de Fotogramas Clave
+builderTools.legend.MachinimaTool.Page4.Description = Los fotogramas clave marcan la posición, rotación y configuraciones de un actor en momentos específicos. El sistema crea animaciones suaves interpolando entre ellos. Añade fotogramas clave para crear movimiento y edítalos para ajustar el timing y la posición.
+builderTools.legend.MachinimaTool.Page4.AddKeyframe = Añadir nuevo fotograma clave al final de la pista del actor, extendiendo la animación
+builderTools.legend.MachinimaTool.Page4.AddAtCurrentFrame = Insertar un fotograma clave en la posición de reproducción actual
+builderTools.legend.MachinimaTool.Page4.CopyKeyframe = Copiar configuraciones de fotograma clave seleccionado para pegar en otro actor o fotograma
+builderTools.legend.MachinimaTool.Page4.DeleteKeyframe = Eliminar el fotograma clave sobre el que estás pasando el cursor
+builderTools.legend.MachinimaTool.Page4.EditKeyframe = Abrir gizmo para ajustar posición y rotación del fotograma clave
+builderTools.legend.MachinimaTool.Page4.MoveActor = Reposicionar todo el camino del actor como un todo
+builderTools.legend.MachinimaTool.Page4.EditFrameTime = Cambiar cuándo ocurre este fotograma clave en la línea de tiempo
+builderTools.legend.MachinimaTool.Page4.AdjustFrameTime = Ajustar el tiempo del fotograma clave antes o después
+
+builderTools.legend.MachinimaTool.Page5.Title = Interacciones del Ratón
+builderTools.legend.MachinimaTool.Page5.Description = Haz clic en los nodos de fotogramas clave en el mundo para interactuar:
+builderTools.legend.MachinimaTool.Page5.SelectKeyframe = Seleccionar fotograma clave (entrar en modo Movimiento Libre)
+builderTools.legend.MachinimaTool.Page5.JumpToKeyframe = Establecer como activo y saltar al fotograma
+builderTools.legend.MachinimaTool.Page5.GizmoTitle = Controles de Gizmo:
+builderTools.legend.MachinimaTool.Page5.TranslationGizmo = Abrir Gizmo de Traslación (bloqueado por eje)
+builderTools.legend.MachinimaTool.Page5.RotationGizmo = Abrir Gizmo de Rotación (cabeza/cuerpo)
+builderTools.legend.MachinimaTool.Page5.FreeMoveTitle = Modo Movimiento Libre:
+builderTools.legend.MachinimaTool.Page5.FreeMoveDescription = Clic izquierdo para confirmar posición, Clic derecho para cancelar.\n\
+Mantén SHIFT para ajustar a superficies a distancia.\n\
+Mantén ALT para ignorar el ajuste a superficies.
+
+builderTools.legend.MachinimaTool.Page6.Title = Modos de Selección
+builderTools.legend.MachinimaTool.Page6.Description = Los modos de selección determinan qué se mueve cuando usas herramientas de transformación. Elige el modo correcto según lo que quieras reposicionar.
+builderTools.legend.MachinimaTool.Page6.CycleMode = Alternar entre modos de selección
+builderTools.legend.MachinimaTool.Page6.KeyframeModeTitle = Modo Fotograma Clave (Predeterminado)
+builderTools.legend.MachinimaTool.Page6.KeyframeModeDesc = Mueve solo el fotograma clave seleccionado. Úsalo para ajustes precisos a puntos individuales a lo largo del camino de un actor sin afectar otros fotogramas clave.
+builderTools.legend.MachinimaTool.Page6.ActorModeTitle = Modo Actor
+builderTools.legend.MachinimaTool.Page6.ActorModeDesc = Mueve todos los fotogramas clave para el actor seleccionado juntos. Todo el camino se desplaza como una unidad, preservando la forma de la animación.
+builderTools.legend.MachinimaTool.Page6.SceneModeTitle = Modo Escena
+builderTools.legend.MachinimaTool.Page6.SceneModeDesc = Mueve el origen de toda la escena, desplazando todos los actores y sus caminos juntos. Útil para reubicar todo tu machinima a un área diferente.
+
+builderTools.legend.MachinimaTool.Page7.Title = Visualización y Origen
+builderTools.legend.MachinimaTool.Page7.DisplayTitle = Alternadores de Visualización:
+builderTools.legend.MachinimaTool.Page7.ToggleDisplay = Alternar visualización de superposición del editor
+builderTools.legend.MachinimaTool.Page7.TogglePathNodes = Alternar visibilidad de nodos de camino
+builderTools.legend.MachinimaTool.Page7.ToggleCamera = Alternar actor de cámara encendido/apagado
+builderTools.legend.MachinimaTool.Page7.ToggleFrustum = Alternar visualización de frustum de cámara
+builderTools.legend.MachinimaTool.Page7.OriginTitle = Controles de Origen de Escena:
+builderTools.legend.MachinimaTool.Page7.GoToOrigin = Teletransportarse al origen de la escena
+builderTools.legend.MachinimaTool.Page7.SetOrigin = Establecer origen de escena a posición del jugador
+builderTools.legend.MachinimaTool.Page7.OffsetToOrigin = Desplazar toda la escena a posición del jugador
+
+builderTools.legend.MachinimaTool.Page8.Title = Caminos y Curvas
+builderTools.legend.MachinimaTool.Page8.Description = Elige cómo se interpolan los fotogramas clave:
+builderTools.legend.MachinimaTool.Page8.LinearHeader = Lineal (Predeterminado)
+builderTools.legend.MachinimaTool.Page8.LinearDesc = Líneas rectas entre fotogramas clave. Movimiento simple y predecible.
+builderTools.legend.MachinimaTool.Page8.BezierHeader = Bezier
+builderTools.legend.MachinimaTool.Page8.BezierDesc = Curvas suaves con manijas de control que puedes arrastrar para dar forma al camino.
+builderTools.legend.MachinimaTool.Page8.SplineHeader = Spline
+builderTools.legend.MachinimaTool.Page8.SplineDesc = Curvas suaves automáticas que pasan por todos los fotogramas clave.
+builderTools.legend.MachinimaTool.Page8.BezierCommands = Comandos de Camino:
+builderTools.legend.MachinimaTool.Page8.EnableBezier = Habilitar bezier
+builderTools.legend.MachinimaTool.Page8.SmoothBezier = Suavizar manijas
+builderTools.legend.MachinimaTool.Page8.EnableSpline = Habilitar spline
+
+builderTools.legend.MachinimaTool.Page9.Title = Comandos de Consola
+builderTools.legend.MachinimaTool.Page9.SceneCommands = Escena: .mach scene [list | add | remove | save | load | copy | set | rename | rotate | clear]
+builderTools.legend.MachinimaTool.Page9.ActorCommands = Actor: .mach actor [list | add | remove | set | model | move | clone | rotate | scale | clear]
+builderTools.legend.MachinimaTool.Page9.EventCommands = Eventos: .mach event [list | add | remove]\n\
+Tipos de eventos: animation, camera, command, particle, target
+builderTools.legend.MachinimaTool.Page9.FileCommands = Archivos: .mach save | load | files | zip | autosave [segundos]
+builderTools.legend.MachinimaTool.Page9.UtilityCommands = Utilidad: .mach tool | fps [valor] | speed [valor] | align | demo [1-7] | restart
+
+builderTools.legend.PasteTool.Page1.Title = Pincel de Pegado de Prefabs
+builderTools.legend.PasteTool.Page1.Description = Permite pegar prefabs rápidamente como si usaras un pincel. Incluye la mayoría de las características del Pincel.
+builderTools.legend.PasteTool.Page1.LoadPrefabOrCopy = Cargar un prefab o copiar una selección
+builderTools.legend.PasteTool.Page1.UseSelectionContents = Para usar el contenido de una selección, haz una selección usando la herramienta de selección y escribe '/copy' luego vuelve a la herramienta de pegado para usar tu copia
+builderTools.legend.PasteTool.Page1.OpensPrefabList = Abrir la Lista de Prefabs; haz clic en un prefab para cargarlo
+builderTools.legend.PasteTool.Page1.PastePrefab = Pegar prefab; mantén para pincelar prefab
+builderTools.legend.PasteTool.Page1.StickPrefab = Adjuntar el prefab a tu objetivo o desadjuntar si ya está adjunto
+builderTools.legend.PasteTool.Page1.RotatePrefabY = Rotar alrededor de Y
+builderTools.legend.PasteTool.Page1.RotatePrefabX = Rotar alrededor de X
+builderTools.legend.PasteTool.Page1.RotatePrefabZ = Rotar alrededor de Z
+builderTools.legend.PasteTool.Page1.ShowTexture = Alternar textura de bloques
+builderTools.legend.PasteTool.Page1.CycleOrigin = Alternar origen (Inferior/Centro/Superior)
+builderTools.legend.PasteTool.Page2.Title = Teclas Modificadoras
+builderTools.legend.PasteTool.Page2.ShiftPrefabLeftRight = Desplazar prefab izquierda o derecha
+builderTools.legend.PasteTool.Page2.ShiftPrefabForwardBackward = Desplazar prefab adelante o atrás
+builderTools.legend.PasteTool.Page2.ShiftPrefabUp = Desplazar prefab arriba
+builderTools.legend.PasteTool.Page2.ShiftPrefabDown = Desplazar prefab abajo
+builderTools.legend.PasteTool.Page2.RotatePrefabLeftRight = Rotar prefab izquierda o derecha
+builderTools.legend.PasteTool.Page2.RollPrefabLeftRight = Inclinar prefab izquierda o derecha
+builderTools.legend.PasteTool.Page2.RollPrefabForwardBackward = Inclinar prefab adelante o atrás
+builderTools.legend.PasteTool.Page2.ResetShifting = Restablecer desplazamiento
+
+builderTools.legend.SculptBrush.Page1.Title = Pincel de Esculpir
+builderTools.legend.SculptBrush.Page1.Description = Permite elevar y bajar el terreno para esculpir y mezclar formas con mayor precisión. Incluye la mayoría de las características del Pincel.
+builderTools.legend.SculptBrush.Page1.MeltAwayBlocks = Derretir bloques donde estás apuntando, capa por capa
+builderTools.legend.SculptBrush.Page1.RaiseLayer = Elevar una capa de bloques donde estás apuntando
+builderTools.legend.SculptBrush.Page1.Smooth = Suavizar terreno áspero
+builderTools.legend.SculptBrush.Page1.MaterialSelectedDescription = Cuando un material está seleccionado, coloca una capa de ese material donde estás apuntando
+builderTools.legend.SculptBrush.Page1.SelectTargetMaterial = Seleccionar material objetivo
+builderTools.legend.SculptBrush.Page1.UndoLastBrush = Deshacer última acción de pincel
+builderTools.legend.SculptBrush.Page1.RedoLastUndo = Rehacer última acción deshecha
+builderTools.legend.SculptBrush.Page1.EditInventoryProperties = Editar materiales, tamaño, forma y otras propiedades desde el inventario
+
+builderTools.legend.SelectionTool.Page1.Title = Selecciones Básicas
+builderTools.legend.SelectionTool.Page1.CreatingSelection = Crear una Selección:
+builderTools.legend.SelectionTool.Page1.HoldAndDrag = 1. Mantén y arrastra para seleccionar el primer eje, luego suelta
+builderTools.legend.SelectionTool.Page1.AdjustAndClick = 2. Ajusta tu ratón, luego haz clic de nuevo para establecer la tercera dimensión
+builderTools.legend.SelectionTool.Page1.ClearSelection = Limpiar Selección
+builderTools.legend.SelectionTool.Page1.ClickDragPanels = Clic y Arrastrar en Paneles de Selección
+builderTools.legend.SelectionTool.Page1.ChangeSelectionSize = Cambiar Tamaño de Selección
+builderTools.legend.SelectionTool.Page1.MoveSelection = Mover Selección
+builderTools.legend.SelectionTool.Page1.ExtrudeFace = Extruir Cara
+builderTools.legend.SelectionTool.Page1.MultipleSelections = Selecciones Múltiples:
+builderTools.legend.SelectionTool.Page1.NextSelection = Siguiente Selección
+builderTools.legend.SelectionTool.Page1.PreviousSelection = Selección Anterior
+builderTools.legend.SelectionTool.Page1.SetRedPoint = Establecer punto Rojo al objetivo
+builderTools.legend.SelectionTool.Page1.SetGreenPoint = Establecer punto Verde al objetivo
+builderTools.legend.SelectionTool.Page2.Title = Copiar / Mover / Rotar
+builderTools.legend.SelectionTool.Page2.WithSelectionCreated = Con una selección creada:
+builderTools.legend.SelectionTool.Page2.ShowMoveTool = Mostrar Herramienta de Movimiento
+builderTools.legend.SelectionTool.Page2.AttachToCursor = Adjuntar Selección al Cursor
+builderTools.legend.SelectionTool.Page2.ShowRotationTool = Mostrar Herramienta de Rotación
+builderTools.legend.SelectionTool.Page2.PasteAndExit = Pegar y Salir
+builderTools.legend.SelectionTool.Page2.DuplicatePasteContinue = Duplicar, Pegar y Continuar
+builderTools.legend.SelectionTool.Page2.CancelMovement = Cancelar movimiento y rotación
+builderTools.legend.SelectionTool.Page2.DuplicateSelection = Duplicar selección, luego entrar en modo Mover / Rotar
+builderTools.legend.SelectionTool.Page2.UsingYourSelection = Usar tu Selección:
+builderTools.legend.SelectionTool.Page2.CopySelection = Copiar Selección
+builderTools.legend.SelectionTool.Page2.CopyUsageOptions = Luego usa la Herramienta de Pegado (pincel + vista previa) o el comando '/paste'
+builderTools.legend.SelectionTool.Page2.SavingPrefabs = Guardar Prefabs:
+builderTools.legend.SelectionTool.Page2.SavePrefabCommand = Guardar selección como prefab con comando de chat
+builderTools.legend.SelectionTool.Page2.LoadPrefabReference = Consulta la leyenda de la Herramienta de Pegado para cargar prefabs a través de la UI
+builderTools.legend.SelectionTool.Page3.Title = Comandos de Selección
+builderTools.legend.SelectionTool.Page3.BasicCommands = Comandos Básicos:\n\
+- /set [Establece selección a bloques]\n\
+- /clear [Limpia todos los bloques en la selección]\n\
+- /walls [Añade paredes a la selección]\n\
+- /move [Mueve el contenido de la selección en la dirección que estás mirando]\n\
+- /undo y /redo [Deshacer y Rehacer X veces]\n\
+- /copy [Copia la selección al portapapeles]\n\
+- /cut [Corta la selección al portapapeles]\n\
+- /paste [Pega el portapapeles en tu posición]\n\
+- /stack [Apila la selección en la dirección que estás mirando X veces]\n\
+- /replace [Reemplazar un material con otro]\n\
+- /hollow [Vacía una forma dejando el centro vacío]\n\
+- /flip [Reflejar los bloques en la dirección que estás mirando]\n\
+- /rotate [Rotar la selección]\n\
+- /expand [Expandir la selección en la dirección que estás mirando]\n\
+- /contract [Reducir la selección por una distancia]\n\
+- /deselect [Limpiar la caja de selección]
+builderTools.legend.SelectionTool.Page3.SeeHelpMenu = ¡Consulta el menú '/help' para más comandos que puedes ejecutar en tu selección!
+
+builderTools.legend.RulerTool.Page1.Title = Mediciones Básicas
+builderTools.legend.RulerTool.Page1.Description = Con la Herramienta de Regla puedes medir distancias entre múltiples puntos en el espacio 3D, con soporte para múltiples líneas de medición.
+builderTools.legend.RulerTool.Page1.PlacePoint = Colocar un punto de medición en tu ubicación objetivo
+builderTools.legend.RulerTool.Page1.EndCurrentLine = Terminar la línea de medición actual e iniciar una nueva
+builderTools.legend.RulerTool.Page1.SnapToAngles = Mantén para habilitar el ajuste a ángulos de 45° para mediciones precisas
+builderTools.legend.RulerTool.Page1.DistanceMeasurement = Las mediciones de distancia se muestran en cada punto y a lo largo de cada segmento de línea. Las líneas están codificadas por colores: Rojo (eje X), Verde (eje Y), Azul (eje Z), Blanco (diagonal)
+
+builderTools.legend.RulerTool.Page2.Title = Edición de Puntos y Líneas
+builderTools.legend.RulerTool.Page2.PointEditing = Editar puntos existentes:
+builderTools.legend.RulerTool.Page2.MovePoint = Clic derecho en un punto existente para recogerlo y moverlo
+builderTools.legend.RulerTool.Page2.DropPoint = Clic derecho de nuevo para soltar el punto en la nueva ubicación
+builderTools.legend.RulerTool.Page2.DeletePoint = Eliminar el punto sobre el que estás pasando el cursor
+builderTools.legend.RulerTool.Page2.ClearCurrentLine = Limpiar todos los puntos de la línea actual
+builderTools.legend.RulerTool.Page2.ClearAllLines = Limpiar todas las líneas y restablecer la herramienta
+
+builderTools.legend.RulerTool.Page3.Title = Múltiples Líneas de Medición
+builderTools.legend.RulerTool.Page3.Description = Con la Herramienta de Regla puedes crear y gestionar múltiples líneas de medición separadas. Cada línea se rastrea independientemente y puede editarse por separado.
+builderTools.legend.RulerTool.Page3.NextLine = Cambiar a la siguiente línea de medición
+builderTools.legend.RulerTool.Page3.PreviousLine = Cambiar a la línea de medición anterior
+builderTools.legend.RulerTool.Page3.SwitchToLine = Clic izquierdo en un punto de otra línea para cambiar a esa línea
+builderTools.legend.RulerTool.Page3.WorkflowTip = Consejo: Después de colocar puntos en una línea, haz clic izquierdo para terminarla y automáticamente iniciar una nueva línea. Las líneas inactivas se muestran con opacidad reducida.
+
+builderTools.legend.SelectPrefabTool.Page1.Title = Selector de Prefabs
+builderTools.legend.SelectPrefabTool.Page1.Description = El editor de prefabs crea un entorno temporal para editar prefabs y guardarlos de nuevo. Si sales del editor de prefabs sin guardar, tus cambios se perderán.
+builderTools.legend.SelectPrefabTool.Page1.SelectingPrefabs = Seleccionar Prefabs:
+builderTools.legend.SelectPrefabTool.Page1.SelectPrefab = Seleccionar un prefab haciendo clic en su ancla
+builderTools.legend.SelectPrefabTool.Page1.UnselectPrefab = Deseleccionar el prefab actualmente seleccionado
+builderTools.legend.SelectPrefabTool.Page1.EditingPrefabs = Editar Prefabs:
+builderTools.legend.SelectPrefabTool.Page1.OpenSaveUI = Abrir la UI de guardar/configuraciones
+builderTools.legend.SelectPrefabTool.Page1.UpdateBoundingBox = Actualizar la caja delimitadora del prefab seleccionado a tu selección actual
+builderTools.legend.SelectPrefabTool.Page1.TeleportToPrefab = Abrir UI de teletransporte a prefab
+builderTools.legend.SelectPrefabTool.Page1.SetAnchorTitle = Herramienta Establecer Ancla:
+builderTools.legend.SelectPrefabTool.Page1.SetAnchorDescription = Usa la herramienta Establecer Ancla de tu inventario para cambiar dónde está ubicado el punto de ancla del prefab. La ancla determina dónde se coloca el prefab cuando se genera.
+builderTools.legend.SelectPrefabTool.Page1.UsefulCommands = Comandos Útiles:
+builderTools.legend.SelectPrefabTool.Page1.KillCommand = /pedit kill - Elimina todas las entidades del prefab seleccionado\n\
+/pedit exit - Sale del editor de prefabs sin guardar cambios
+
+builderTools.tools.Paste.args.Origin.name = Origen
+builderTools.tools.Paste.args.Origin.values.Anchor = Ancla
+builderTools.tools.Paste.args.Origin.values.Bottom = Inferior
+builderTools.tools.Paste.args.Origin.values.Center = Centro
+builderTools.tools.Paste.args.Origin.values.Top = Superior
+
+builderTools.legend.EntityTool.Page1.Title = Herramienta de Entidades
+builderTools.legend.EntityTool.Page1.Description = Genera NPCs y modelos de items, bloques y criaturas. Selecciona, mueve, rota y escala entidades en tu mundo.
+builderTools.legend.EntityTool.Page1.SelectingEntities = Seleccionar Entidades:
+builderTools.legend.EntityTool.Page1.SelectEntity = Seleccionar/agarrar entidad
+builderTools.legend.EntityTool.Page1.FreeMove = Movimiento libre de entidad (mantén y arrastra)
+builderTools.legend.EntityTool.Page1.CancelMovement = Cancelar movimiento y revertir posición
+builderTools.legend.EntityTool.Page1.AdjustDistance = Ajustar distancia de entidad
+
+builderTools.legend.EntityTool.Page2.Title = Modos de Transformación
+builderTools.legend.EntityTool.Page2.TransformModes = Modos de Transformación:
+builderTools.legend.EntityTool.Page2.TranslateMode = Entrar en modo de traslación
+builderTools.legend.EntityTool.Page2.RotateMode = Entrar en modo de rotación
+builderTools.legend.EntityTool.Page2.RotateHeadMode = Entrar en modo de rotación de cabeza
+builderTools.legend.EntityTool.Page2.FreeMoveMode = Adjuntar al cursor
+builderTools.legend.EntityTool.Page2.Scale = Escalar entidad seleccionada
+
+builderTools.legend.EntityTool.Page3.Title = Acciones
+builderTools.legend.EntityTool.Page3.EntityActions = Acciones de Entidad:
+builderTools.legend.EntityTool.Page3.Clone = Clonar entidad seleccionada
+builderTools.legend.EntityTool.Page3.Remove = Eliminar entidad seleccionada
+builderTools.legend.EntityTool.Page3.Freeze = Alternar congelación de entidad
+builderTools.legend.EntityTool.Page3.MovementOptions = Opciones de Movimiento:
+builderTools.legend.EntityTool.Page3.SurfaceLock = Alternar modo de bloqueo de superficie
+builderTools.legend.EntityTool.Page3.SpawnUI = UI de Generación:
+builderTools.legend.EntityTool.Page3.OpenSpawnUI = Abrir UI de Generación de Entidades
+
+builderTools.panel.selectedEntity = Entidad Seleccionada
+builderTools.panel.entitySettings = Configuración de Herramienta de Entidades
+builderTools.panel.noSelection = No hay entidad seleccionada
+builderTools.panel.entityType = Tipo
+builderTools.panel.entityModel = Modelo
+builderTools.panel.entityName = Nombre
+builderTools.panel.entityPosition = Posición
+builderTools.panel.entityRotation = Rotación
+builderTools.panel.entityScale = Escala
+builderTools.panel.entityAllowPickup = Permitir Recoger
+builderTools.panel.entityClone = Clonar
+builderTools.panel.entityRemove = Eliminar
+builderTools.panel.entityPin = Fijar Entidad
+builderTools.panel.entityUnpin = Desfijar Entidad
+builderTools.panel.surfaceLock = Bloquear a Superficie
+builderTools.panel.gridSnap = Ajuste a Cuadrícula
+builderTools.panel.gridSize = Tamaño de Cuadrícula
+
+builderTools.commands.clearEntities.description = Elimina todas las entidades en la selección actual.
+
+builderTools.entityType.npc = NPC
+builderTools.entityType.item = Item
+builderTools.entityType.model = Modelo
+builderTools.entityType.unknown = Desconocido
+builderTools.entityModel.fallback.npc = NPC #{id}
+builderTools.entityModel.fallback.item = Item #{id}
+builderTools.entityModel.fallback.block = Bloque #{id}
+builderTools.entityModel.fallback.unknown = #{id}
+
+builderTools.panel.entityLightEnabled = Luz Habilitada
+builderTools.panel.entityLightColor = Color de Luz
+builderTools.panel.entityLightRadius = Radio de Luz
+builderTools.panel.npcDebug = Depuración de NPC
+builderTools.panel.npcState = Estado
+builderTools.panel.npcHealth = Salud
+builderTools.panel.npcStamina = Resistencia
+builderTools.panel.npcSpeed = Velocidad
+builderTools.panel.npcTarget = Objetivo
+builderTools.panel.npcTarget.none = Ninguno
+# === codex ===
+codex.title = Códice
+
+codex.movement = Movimiento
+
+codex.mantling = Escalada
+codex.mantling.description = Cuando te enfrentas a un obstáculo más alto que tú, muévete hacia adelante y presiona saltar para escalarlo.
+
+codex.sliding = Deslizamiento
+codex.sliding.description = Mientras corres, presiona el atajo de teclado "Agacharse" para deslizarte.
+
+codex.rolling = Rodamiento
+codex.rolling.description = Mientras caes, mantén el atajo de teclado "Agacharse" para rodar y anular el daño por caída.
+# === confirmQuitOverlay ===
+confirmQuitOverlay.title = Salir del Juego
+confirmQuitOverlay.text = ¿Seguro que quieres salir?
+
+confirmQuitOverlay.buttons.returnToGame = Volver al Juego
+confirmQuitOverlay.buttons.quitToDesktop = Salir al Escritorio
+# === contentCreation ===
+contentCreation.pageTitle = Herramientas Creativas
+
+contentCreation.introText = Desde aquí puedes acceder a diferentes herramientas y editores que te ayudarán a crear contenido en Hytale.\n\
+\n\
+Simplemente elige una de las herramientas del menú de arriba para comenzar.
+
+contentCreation.actionButton.toggleBlockEditingTools = Alternar Herramientas de Edición de Bloques
+
+contentCreation.notification.noBlockTargeted = Apunta a un bloque para abrirlo en el Editor de Assets.
+
+# Blockbench Modals
+contentCreation.modal.blockbench.installRequired.title = Instalación de Blockbench Requerida
+contentCreation.modal.blockbench.installRequired.text = Estamos usando Blockbench para edición de modelos 3D. Parece que no tienes Blockbench instalado.\n\nSolo es posible lanzar Blockbench desde Hytale si instalaste Blockbench usando el instalador. \n\n¿Te gustaría instalarlo ahora desde su sitio web?
+contentCreation.modal.blockbench.installRequired.confirm = Instalar Blockbench
+contentCreation.modal.blockbench.pluginRequired.title = Plugin de Hytale Requerido
+contentCreation.modal.blockbench.pluginRequired.text = Tienes Blockbench instalado, pero falta el plugin de Hytale.\n\nInstala el plugin de Hytale. Encontrarás las instrucciones en el sitio web de Blockbench.
+contentCreation.modal.blockbench.pluginRequired.confirm = Mostrar Instrucciones de Instalación
+contentCreation.modal.blockbench.launchFailed.title = Error al Lanzar Blockbench
+contentCreation.modal.blockbench.launchFailed.text = Se encontró Blockbench en tu sistema, pero no pudimos lanzarlo.\n\nPor favor, intenta lanzar Blockbench manualmente.
+
+contentCreation.navigation.assets = Assets
+
+contentCreation.navigation.assetEditor = Editor de Assets
+contentCreation.navigation.assetEditor.tooltipTitle = Lanzar Aplicación Editor de Assets
+contentCreation.navigation.assetEditor.tooltipDesc = Abre un programa externo para editar assets de configuración del juego en tiempo real.
+contentCreation.navigation.blockbench = Editor de Modelos
+contentCreation.navigation.blockbench.tooltipTitle = Lanzar Aplicación Blockbench (Editor de Modelos)
+contentCreation.navigation.blockbench.tooltipDesc = Crea tus propios modelos y animaciones para Hytale.
+contentCreation.navigation.nodeeditor = Editor de Nodos de Assets
+contentCreation.navigation.nodeeditor.tooltipTitle = Lanzar Aplicación Editor de Nodos de Assets
+contentCreation.navigation.nodeeditor.tooltipDesc = Edita assets usando un editor de nodos de scripting visual.
+contentCreation.navigation.machinima = Machinima
+contentCreation.navigation.machinima.tooltipTitle = Abrir Editor de Machinima
+contentCreation.navigation.machinima.tooltipDesc = Crea tus propias películas dentro de Hytale usando el editor de Machinima.
+contentCreation.navigation.buildertools = Herramientas de Construcción
+contentCreation.navigation.buildertools.tooltipTitle = Abrir Herramientas de Construcción
+contentCreation.navigation.buildertools.tooltipDesc = Herramientas de Edición de Bloques (Selección, Pincel, Esculpir, Etc.)\n\
+\n\
+Modifica los bloques en tu mundo con las herramientas de edición de bloques que se encuentran en las pestañas de herramientas del inventario creativo.
+
+contentCreation.modal.nodeeditor.nonsupported.title = Plataforma no compatible
+contentCreation.modal.nodeeditor.nonsupported.text = El editor de nodos actualmente no es compatible con tu plataforma.\n\nEn este momento solo admitimos Windows y estamos trabajando en llevar esta característica a todas las plataformas de PC.
+
+contentCreation.navigation.worldtools = Mundo
+contentCreation.navigation.worldtools.prefabEditor = Editor de Prefabs
+contentCreation.navigation.worldtools.prefabEditor.tooltipTitle = Crear o editar prefabs en un espacio separado.
+contentCreation.navigation.worldtools.prefabList = Lista de Prefabs
+contentCreation.navigation.worldtools.prefabList.tooltipTitle = Lista todos los prefabs creados por el usuario; haz clic en uno para cargarlo en la Herramienta de Pegado.
+contentCreation.navigation.worldtools.spawnEntity = Generar Entidad
+contentCreation.navigation.worldtools.spawnParticle = Generar Partícula
+contentCreation.navigation.worldtools.changeModel = Cambiar Modelo de Jugador
+contentCreation.navigation.worldtools.tintChunk = Teñir Chunk
+contentCreation.navigation.worldtools.instances = Instancias
+contentCreation.navigation.worldtools.playSound = Reproducir Sonido
+contentCreation.navigation.worldtools.playSound.tooltipTitle = Navegar y reproducir eventos de sonido.
+contentCreation.navigation.worldtools.importObj = Importar OBJ
+contentCreation.navigation.worldtools.importObj.tooltipTitle = Convertir modelos OBJ 3D a voxels y copiar al portapapeles.
+contentCreation.navigation.worldtools.importImage = Importar Imagen
+contentCreation.navigation.worldtools.importImage.tooltipTitle = Convertir imágenes 2D a arte de bloques y copiar al portapapeles.
+
+contentCreation.navigation.help = Ayuda
+contentCreation.navigation.help.commands = Comandos
+# === controls ===
+# Timeline Control
+controls.timeline.tooltip.muteTrack = Silenciar Pista
+controls.timeline.tooltip.playPause = Reproducir/Pausar
+controls.timeline.tooltip.stop = Detener
+controls.timeline.tooltip.addTrack = Añadir Pista
+controls.timeline.button.autoRestart = Reinicio Automático
+controls.timeline.tooltip.toggleLoop = Alternar Bucle
+controls.timeline.label.time = Tiempo: {time}s
+controls.timeline.label.frame = Fotograma: {frame}
+controls.timeline.label.duration = Duración: {duration}
+controls.timeline.label.fps = FPS: {fps}
+controls.timeline.tooltip.keyframe = Fotograma: {time}
+# === devTools ===
+devTools.tabs.Console = Consola
+devTools.tabs.GameInfo = Información del Juego
+
+devTools.options = Opciones
+
+devTools.popupMenu.copyGameInfo = Copiar información del juego al portapapeles
+devTools.popupMenu.createDefect = Crear Defecto
+
+devTools.gameStats.popupMenu.editInAssetEditor = Editar en Editor de Assets
+devTools.gameStats.popupMenu.copyValue = Copiar Valor
+
+devTools.logEntry.popupMenu.copyMessage = Copiar Mensaje
+
+devTools.gameInfo.sections.Build = Compilación
+devTools.gameInfo.sections.Hardware = Hardware
+devTools.gameInfo.sections.World = Mundo
+devTools.gameInfo.sections.Chunks = Chunks
+devTools.gameInfo.sections.AtlasSizes = Tamaños de Atlas
+devTools.gameInfo.sections.Assets = Assets
+devTools.gameInfo.sections.UI = UI
+devTools.gameInfo.sections.Particles = Partículas
+devTools.gameInfo.sections.Network = Red
+
+devTools.gameInfo.keys.Branch = Rama
+devTools.gameInfo.keys.Revision = Revisión
+devTools.gameInfo.keys.FrameworkVersion = Versión de .Net
+
+devTools.gameInfo.keys.GPUVendor = GPU
+devTools.gameInfo.keys.GPURenderer = Renderizador GPU
+devTools.gameInfo.keys.GPUVersion = Versión GPU
+devTools.gameInfo.keys.WindowSize = Tamaño de Ventana
+devTools.gameInfo.keys.ViewportSize = Tamaño de Viewport
+devTools.gameInfo.keys.SceneSize = Tamaño de Escena
+
+devTools.gameInfo.keys.Biome = Bioma
+devTools.gameInfo.keys.Zone = Zona
+devTools.gameInfo.keys.Environment = Entorno
+devTools.gameInfo.keys.Weather = Clima
+devTools.gameInfo.keys.Entities = Entidades
+devTools.gameInfo.keys.AudioEvents = Eventos de Audio
+devTools.gameInfo.keys.SoundEffect = Efecto de Sonido
+devTools.gameInfo.keys.ViewDistance = Distancia de Vista
+devTools.gameInfo.keys.Heightmap = Mapa de Alturas
+devTools.gameInfo.keys.Tint = Tinte
+devTools.gameInfo.keys.Light = Luz
+devTools.gameInfo.keys.Music = Música
+devTools.gameInfo.keys.TargetBlock = Bloque Objetivo
+devTools.gameInfo.keys.HitBox = Caja de Colisión
+devTools.gameInfo.keys.Orientation = Orientación
+devTools.gameInfo.keys.FeetPosition = Posición de los Pies
+devTools.gameInfo.keys.ChunkPosition = Posición del Chunk
+
+devTools.gameInfo.keys.MapAtlasSize = Mapa
+devTools.gameInfo.keys.EntityAtlasSize = Entidad
+devTools.gameInfo.keys.IconAtlasSize = Icono
+devTools.gameInfo.keys.UIAtlasSize = UI
+devTools.gameInfo.keys.CustomUIAtlasSize = UI Personalizada
+
+devTools.gameInfo.keys.ChunksLoaded = Cargados
+devTools.gameInfo.keys.ChunksDrawable = Dibujables
+devTools.gameInfo.keys.ChunksMax = Máximo
+devTools.gameInfo.keys.ChunksQueued = En Cola
+devTools.gameInfo.keys.ChunksRebuilding = Reconstruyendo
+devTools.gameInfo.keys.ChunksUploadReady = Listos para Subir
+devTools.gameInfo.keys.ChunksToUpdate = Por Actualizar
+devTools.gameInfo.keys.ChunksUpToDate = Actualizados
+
+devTools.gameInfo.keys.ActivelyReferencedAssets = Referenciados Activamente
+devTools.gameInfo.keys.BuiltInAssets = Integrados
+devTools.gameInfo.keys.CachedAssets = En Caché
+
+devTools.gameInfo.keys.UIScale = Escala
+
+devTools.gameInfo.keys.ParticleSystems = Sistemas
+devTools.gameInfo.keys.ParticleProxies = Proxies
+devTools.gameInfo.keys.ParticleBlend = Mezcla
+devTools.gameInfo.keys.ParticleDistortion = Distorsión
+devTools.gameInfo.keys.ParticleErosion = Erosión
+
+devTools.gameInfo.keys.NetworkSent = Enviado
+devTools.gameInfo.keys.NetworkReceived = Recibido
+# === disconnection ===
+disconnection.title.disconnected = Desconectado del servidor
+disconnection.title.failedToConnect = Error al conectar con el servidor
+
+disconnection.button.quitToMainMenu = Salir al Menú Principal
+disconnection.button.reconnect = Reconectar
+disconnection.button.reconnect.inProgress = Reconectando...
+
+disconnection.button.tryAgain = Intentar de Nuevo
+disconnection.button.tryAgain.inProgress = Conectando...
+
+disconnection.autoConnectingIn = Conectando en {seconds}
+
+disconnection.error.unexpectedError = Ocurrió un error inesperado
+disconnection.error.noConnectectionEstablished = No se pudo establecer la conexión
+# === gameLoadingView ===
+gameLoadingView.hints.constructionThanks = ¡Gracias por jugar mientras estamos en construcción!
+gameLoadingView.hints.futureTipsAndTricks = Esta pantalla te mostrará consejos y trucos para ayudarte en tu aventura.
+
+gameLoadingView.status.waitingForShutdown = Esperando a que el servidor termine de cerrarse...
+gameLoadingView.status.connecting = Conectando...
+gameLoadingView.status.connectingP2P = Conectando a '{name}' de {host}... ({current}/{total})
+gameLoadingView.status.bootingServer = Iniciando servidor...
+gameLoadingView.status.enterPassword = Ingresa la contraseña del servidor
+gameLoadingView.status.wrongPassword = Contraseña incorrecta. {attempts, plural, one {# intento} other {# intentos}} restantes.
+
+gameLoadingView.password.title = Contraseña del Servidor
+gameLoadingView.password.submit = Iniciar Sesión
+# === gamePageNavigation ===
+gamePageNavigation.buttons.Inventory = Inventario
+gamePageNavigation.buttons.Map = Mapa
+gamePageNavigation.buttons.ContentCreation = Herramientas Creativas
+gamePageNavigation.buttons.ContentCreation.disabledTooltip = El menú creativo solo está disponible en modo Creativo.
+gamePageNavigation.buttons.ContentCreation.disabledTooltip.title = [TMP] MODO CREATIVO
+gamePageNavigation.buttons.ContentCreation.disabledTooltip.description = [TMP] En modo creativo obtienes acceso a poderosas herramientas de edición, para cambiar a modo creativo, '/op self' y luego alterna el modo de juego con la tecla 'O'
+gamePageNavigation.earlyAccess = Acceso Anticipado
+# === general ===
+general.button.cancel = Cancelar
+general.button.confirm = Confirmar
+general.button.save = Guardar
+general.button.ok = Aceptar
+general.button.saveChanges = Guardar Cambios
+general.button.discardChanges = Descartar Cambios
+general.button.resetDefaults = Restablecer Valores Predeterminados
+general.button.close = Cerrar
+general.button.back = Atrás
+general.button.add = Añadir
+general.button.delete = Eliminar
+general.button.remove = Quitar
+general.button.edit = Editar
+general.button.select = Seleccionar
+general.button.browse = Examinar
+
+general.label.loading = Cargando...
+
+general.searchField.placeholder = Buscar
+general.filterField.placeholder = Filtrar
+
+general.dialog.error.title = Error
+
+general.checkbox.on = Activado
+general.checkbox.off = Desactivado
+
+general.gamemodes.adventure = Aventura
+general.gamemodes.creative = Creativo
+
+general.relativeTime.now = Ahora mismo
+general.relativeTime.lessThanAMinute = Hace menos de un minuto
+general.relativeTime.minute = hace un minuto
+general.relativeTime.minutes = hace {minutes} minutos
+general.relativeTime.hour = hace una hora
+general.relativeTime.hours = hace {hours} horas
+general.relativeTime.day = hace un día
+general.relativeTime.days = hace {days} días
+general.relativeTime.month = hace un mes
+general.relativeTime.months = hace {months} meses
+general.relativeTime.year = hace un año
+general.relativeTime.years = hace {years} años
+
+general.chatMessage.failedToSaveScreenshot = ¡Error al guardar la captura de pantalla!
+general.chatMessage.requestCancelled = La solicitud fue cancelada
+# === hud ===
+hud.playerList.onlinePlayers = Jugadores en Línea
+hud.playerList.username = Nombre de Usuario
+hud.playerList.ping = Ping
+
+hud.itemSlotSelector.noItem = Sin Item
+hud.itemSlotSelector.empty = Vacío
+hud.itemSlotSelector.invalidItem = Item Inválido
+
+hud.entityEffects.defaultBuffName = Beneficio
+hud.entityEffects.defaultDebuffName = Perjuicio
+
+hud.portalPanel.title = {name}
+hud.portalPanel.portalLabel = Fragmento de Orbis
+hud.portalPanel.timeUntilBreach = Tiempo hasta la brecha del vacío
+hud.portalPanel.timeUntilClose = Tiempo hasta que el portal se cierre
+
+hud.inputBindings.inventory = Inventario
+hud.inputBindings.creationTools = Herramientas Creativas
+hud.inputBindings.map = Mapa
+hud.inputBindings.rotateBlock = Rotar
+hud.inputBindings.selectBlockVariant = Variante de Bloque
+
+hud.networkQuality.ping.good = Latencia Baja (<50ms)
+hud.networkQuality.ping.okay = Latencia Moderada (50-100ms) - es posible que notes lag menor.
+hud.networkQuality.ping.poor = Latencia Alta (100-200ms) - es posible que experimentes lag.
+hud.networkQuality.ping.bad = Latencia Muy Alta (>=200ms) - el juego puede ser lento o no responder.
+hud.networkQuality.jitter.good = Jitter Bajo (<5ms)
+hud.networkQuality.jitter.okay = Jitter Moderado (5-15ms) - es posible que notes microcortes menores.
+hud.networkQuality.jitter.poor = Jitter Alto (15-30ms) - el juego puede sentirse desigual.
+hud.networkQuality.jitter.bad = Jitter Muy Alto (>=30ms) - pueden ocurrir picos de lag frecuentes o rubberbanding.
+hud.networkQuality.packetLoss.good = Pérdida de Paquetes Baja (<0.1%)
+hud.networkQuality.packetLoss.okay = Pérdida de Paquetes Moderada (0.1-1%) - es posible que notes retrasos ocasionales o acciones faltantes.
+hud.networkQuality.packetLoss.poor = Pérdida de Paquetes Alta (1-3%) - algunas acciones o actualizaciones pueden no registrarse.
+hud.networkQuality.packetLoss.bad = Pérdida de Paquetes Muy Alta (>=3%) - pueden ocurrir desincronizaciones severas o desconexiones.
+
+hud.networkQuality.worldSaving = Guardando mundo
+hud.networkQuality.offlineMode = Modo Sin Conexión - Tu sesión expiró. Reinicia el juego para volver a estar en línea.
+
+hud.sleep.awaiting = {asleep}/{total} jugadores durmiendo...
+hud.sleep.waitingOn = Esperando a {who}
+
+hud.chat.openLinkModal.title = ¿Abrir Sitio Web Externo?
+hud.chat.openLinkModal.text = Estás a punto de abrir el sitio web "{url}" en un navegador web. \n\
+\n\
+Ten cuidado al visitar enlaces de otros jugadores, especialmente si piden información personal.\n\
+\n\
+¿Estás seguro de que quieres continuar?
+hud.chat.openLinkModal.confirm = Abrir Sitio Web
+# === inventory ===
+inventory.chest.title = Cofre
+inventory.chest.tooltip.takeAll = Tomar Todo - Mueve todos los items del contenedor al inventario.
+inventory.chest.tooltip.putAll = Poner Todo - Mueve todos los items del inventario al contenedor.
+inventory.chest.tooltip.quickStack = Apilar Rápido - Mueve items del inventario al contenedor para tipos de items ya presentes.
+
+inventory.inventory.title = Inventario
+inventory.itemQuantityPopup.title = Dividir Pila:
+
+inventory.itemLibrary.title = Biblioteca de Items
+inventory.itemLibrary.options.title = Opciones
+inventory.itemLibrary.options.showVariants = Mostrar Variantes
+
+inventory.itemPreview.title = Vista Previa del Item
+
+inventory.character.tooltip.togglePocketCrafting = Alternar Fabricación de Bolsillo
+inventory.character.tooltip.toggleBackpack = Alternar Mochila
+inventory.character.tooltip.lockedBackpack = Desbloqueado al fabricar la Mejora de Mochila.
+inventory.character.tooltip.toggleMemories = Alternar Recuerdos Recolectados
+inventory.character.tooltip.disabledMemories = [TMP] Los Recuerdos están deshabilitados en este contexto.
+inventory.character.tooltip.disabledBackpack = [TMP] La Mochila está deshabilitada en este contexto.
+inventory.character.tooltip.lockedMemories = Encuentra el Templo Olvidado para aprender más.
+inventory.character.tooltip.pocketCraftingDisabled = [TMP] La Fabricación de Bolsillo está deshabilitada en este contexto.
+
+inventory.character.stats.mana = Maná
+inventory.character.stats.health = Salud
+inventory.character.stats.stamina = Resistencia
+inventory.character.stats.defense = Defensa
+inventory.character.stats.stats = Estadísticas
+
+inventory.crafting.title = Fabricación
+inventory.crafting.button.craft = Fabricar
+inventory.crafting.button.craft1 = Fabricar
+inventory.crafting.button.craft10 = x10
+inventory.crafting.button.craft10.tooltip = Fabricar x10
+inventory.crafting.button.craftAll = Todo
+inventory.crafting.button.craftAll.tooltip = Fabricar Todo
+inventory.crafting.button.craftX = x{count}
+inventory.crafting.button.crafting = Fabricando...
+inventory.crafting.unknownItem = Item Desconocido
+
+inventory.crafting.unknownItem.knowledgeRequired = Receta aún no descubierta
+inventory.crafting.unknownItem.memoriesCountRequired = Encuentra el <color is="#f1ba50">Templo Olvidado</color> y restaura {memories} Recuerdos para desbloquear esta receta!
+inventory.crafting.lockedItem.benchTierLevelRequired = Requiere banco {benchname} nivel {level}
+
+inventory.bench.tierLevelX = Nivel {level}
+inventory.bench.tierLevelX.requirements = Requisitos del nivel {level}
+inventory.bench.tierLevelX.upgrade = Mejorar al nivel {level}
+inventory.bench.tier.button.upgrade = Mejorar
+inventory.bench.tier.max = NIVEL MÁXIMO ALCANZADO
+
+inventory.crafting.ingredient.tooltip.pullingFromChests = No tienes suficientes ingredientes en tu inventario. Usando items de cofres cercanos.
+
+inventory.crafting.options.hideUnknownRecipes = Ocultar recetas desconocidas
+
+inventory.processing.button.turnOn = Encender
+inventory.processing.button.turnOff = Apagar
+inventory.processing.panel.fuel.title = Combustible
+inventory.processing.panel.output.title = Salida
+
+inventory.panel.input.title = Entrada
+
+inventory.itemInfo.title = Información del Item
+inventory.itemInfo.hoverInfo = Pasa el cursor sobre un item para encontrar más información aquí.
+inventory.itemInfo.itemSet = Conjunto de Items
+
+inventory.recipesButton = Recetas
+
+inventory.recipeCataloguePopup.title = Catálogo de Recetas
+
+inventory.fieldcraft.title = Fabricación de Bolsillo
+
+inventory.storage.filterTooltips.weapons = Mostrar Solo Armas
+inventory.storage.filterTooltips.armor = Mostrar Solo Armaduras
+inventory.storage.filterTooltips.blocks = Mostrar Solo Materiales de Construcción
+
+inventory.button.autoSort.tooltip = Ordenar Items por Tipo
+inventory.dropdown.autoSortBy = Autoordenar por:
+inventory.dropdown.autoSort.types.Name = Nombre
+inventory.dropdown.autoSort.types.Type = Tipo
+inventory.dropdown.autoSort.types.Rarity = Rareza
+
+inventory.memories.title = Recuerdos Recolectados
+
+inventory.action.toggleBuilderTools = Alternar Herramientas de Construcción
+inventory.action.pickHalf = Tomar la Mitad
+inventory.action.pickOne = Tomar Uno
+inventory.action.smartMove = Transferir
+inventory.action.resize = Redimensionar
+inventory.action.placeOne = Colocar Uno
+inventory.action.resizeMod = Redimensionar x5
+# === itemTooltip ===
+itemTooltip.resourceType.name = Recurso: {name}
+itemTooltip.id = ID:
+itemTooltip.utility = Utilidad
+itemTooltip.consumable = Consumible
+
+itemTooltip.cursed.label = Maldito
+itemTooltip.cursed.help = Sobrevive al Fragmento para Purificar
+
+itemTooltip.stats.Health = Salud
+itemTooltip.stats.Stamina = Resistencia
+itemTooltip.stats.Mana = Maná
+itemTooltip.stats.Oxygen = Oxígeno
+itemTooltip.stats.Defense = Defensa
+itemTooltip.stats.FireResistance = Resistencia al Fuego
+itemTooltip.stats.WaterResistance = Resistencia al Agua
+itemTooltip.stats.EarthResistance = Resistencia a la Tierra
+itemTooltip.stats.AirResistance = Resistencia al Aire
+itemTooltip.stats.SignatureEnergy = Energía de Firma
+itemTooltip.stats.Ammo = Munición
+itemTooltip.stats.SignatureCharges = Cargas de Firma
+
+itemTooltip.damageClass.unknown = Desconocido
+itemTooltip.damageClass.light = Ataque Ligero
+itemTooltip.damageClass.charged = Ataque Cargado
+itemTooltip.damageClass.signature = Ataque de Firma
+
+itemTooltip.increases = Aumenta
+itemTooltip.decreases = Disminuye
+itemTooltip.modifies = Modifica
+itemTooltip.damageBy = daño por:
+itemTooltip.resistance = Resistencia:
+
+itemTooltip.oneHanded = Una Mano
+itemTooltip.twoHanded = Dos Manos
+# === machinima ===
+machinima.bindings.TogglePause = Alternar Pausa
+machinima.bindings.ToggleDisplay = Alternar Visualización
+machinima.bindings.ToggleCamera = Alternar Cámara
+machinima.bindings.RestartScene = Reiniciar Escena
+machinima.bindings.FrameDecrement = Decrementar Fotograma
+machinima.bindings.FrameIncrement = Incrementar Fotograma
+machinima.bindings.FrameTimeDecrease = Disminuir Tiempo de Fotograma
+machinima.bindings.FrameTimeIncrease = Aumentar Tiempo de Fotograma
+machinima.bindings.KeyframeDecrement = Decrementar Fotograma Clave
+machinima.bindings.KeyframeIncrement = Incrementar Fotograma Clave
+machinima.bindings.PlaybackSpeedDecrease = Disminuir Velocidad de Reproducción
+machinima.bindings.PlaybackSpeedIncrease = Aumentar Velocidad de Reproducción
+machinima.bindings.AddKeyframe = Añadir Fotograma Clave
+machinima.bindings.RemoveKeyframe = Eliminar Fotograma Clave
+machinima.bindings.EditKeyframe = Editar Fotograma Clave
+machinima.bindings.OriginAction = Acción de Origen
+machinima.bindings.CycleSelectionMode = Alternar Modo de Selección
+
+# Header
+machinima.header.placeholder.selectScene = Selecciona una Escena
+machinima.header.button.create = Crear
+machinima.header.button.delete = Eliminar
+machinima.header.button.save = Guardar
+machinima.header.button.settings = Configuración
+machinima.header.button.help = Ayuda
+
+# Modal Titles
+machinima.modal.title.inputBindings = Asignaciones de Entrada
+machinima.modal.title.editScene = Editar Escena
+machinima.modal.title.createScene = Crear Nueva Escena
+machinima.modal.title.createActor = Crear Nuevo Actor
+machinima.modal.title.editActor = Editar Actor
+machinima.modal.title.editKeyframeEvent = Editar Evento de Fotograma Clave
+machinima.modal.title.addKeyframeSetting = Añadir Configuración de Fotograma Clave
+machinima.modal.title.addKeyframeEvent = Añadir Evento de Fotograma Clave
+machinima.modal.title.deleteEvent = Eliminar Evento
+machinima.modal.title.deleteScene = Eliminar Escena
+
+# Modal Buttons
+machinima.modal.button.close = Cerrar
+machinima.modal.button.saveChanges = Guardar Cambios
+machinima.modal.button.createScene = Crear Escena
+machinima.modal.button.createActor = Crear Actor
+machinima.modal.button.addSetting = Añadir Configuración
+machinima.modal.button.addEvent = Añadir Evento
+machinima.modal.button.delete = Eliminar
+
+# Modal Messages
+machinima.modal.message.deleteEvent = ¿Quieres eliminar el evento '{name}'?
+machinima.modal.message.deleteScene = ¿Quieres eliminar la escena '{name}'?
+
+# Modal Labels
+machinima.modal.label.name = Nombre
+machinima.modal.label.type = Tipo
+machinima.modal.label.animationSlot = Ranura de Animación
+machinima.modal.label.animationId = ID de Animación
+machinima.modal.label.command = Comando
+machinima.modal.label.particleSystem = Sistema de Partículas
+machinima.modal.label.targetActor = Actor Objetivo
+machinima.modal.label.actorType = Tipo de Actor
+machinima.modal.label.item = Item
+machinima.modal.label.scale = Escala
+machinima.modal.label.model = Modelo
+machinima.modal.label.fieldOfView = Campo de Visión
+machinima.modal.label.lighting = Emitiendo luz
+machinima.modal.label.light = Color de luz
+
+# Modal Checkboxes
+machinima.modal.checkbox.activateCamera = Activar Cámara
+
+# Modal Placeholders
+machinima.modal.placeholder.actorName = Nombre del Actor
+machinima.modal.placeholder.selectActorType = Selecciona un Tipo de Actor
+machinima.modal.placeholder.selectEvent = Selecciona un Evento
+machinima.modal.placeholder.selectItem = Selecciona un Item
+
+# Keyframe Editor
+machinima.keyframe.tab.settings = Configuración
+machinima.keyframe.tab.events = Eventos
+machinima.keyframe.button.addSetting = Añadir Configuración
+machinima.keyframe.button.addEvent = Añadir Evento
+machinima.keyframe.button.edit = Editar
+machinima.keyframe.button.delete = Eliminar
+machinima.keyframe.tooltip.deleteEvent = Eliminar Evento
+# === mainMenu ===
+# Navigation
+
+mainMenu.navigation.quit = Salir
+mainMenu.navigation.settings = Configuración
+mainMenu.navigation.worlds = Mundos
+mainMenu.navigation.minigames = Minijuegos
+mainMenu.navigation.servers = Servidores
+mainMenu.navigation.avatar = Mi Avatar
+mainMenu.navigation.shop = Tienda
+
+mainMenu.discord.button.label = Unirse a Discord
+mainMenu.discord.button.tooltip = Abre nuestro Discord en un navegador externo
+
+mainMenu.feedback.button.label = [TMP] Dar Opinión
+
+# Minigames
+
+mainMenu.minigames.title = Minijuegos
+mainMenu.minigames.title.appendix = ¡Próximamente!
+
+mainMenu.minigames.wip.title = WIP
+mainMenu.minigames.wip.text = Este modo de juego estará disponible en una fecha futura
+
+# Shop
+
+mainMenu.shop.title = Ediciones Disponibles
+mainMenu.shop.owned = Propiedad
+mainMenu.shop.upgrade = Mejorar
+
+# Multiplayer
+
+mainMenu.servers.title = Servidores
+
+mainMenu.servers.groups.recent = Recientes
+mainMenu.servers.groups.favorite = Favoritos
+mainMenu.servers.groups.friends = Amigos
+mainMenu.servers.groups.all = Todos los Servidores
+mainMenu.servers.groups.lan = Local
+
+mainMenu.servers.groups.join = Unirse al Servidor
+mainMenu.servers.groups.homepage = Ver Página Completa del Servidor
+
+mainMenu.servers.lookingForLan = Buscando servidores locales...
+mainMenu.servers.connectingToServer = Conectando a {name}...
+mainMenu.servers.connect = Conectar
+mainMenu.servers.connectionAddress = Dirección de Conexión
+mainMenu.servers.connectDirectly = Conexión Directa
+mainMenu.servers.joinViaCode = Unirse por Código
+mainMenu.servers.inviteCode = Código de Invitación
+mainMenu.servers.inviteCodePlaceholder = Pega el código de invitación aquí...
+mainMenu.servers.join = Unirse
+mainMenu.servers.joinViaCode.error.empty = Por favor ingresa un código de invitación
+mainMenu.servers.joinViaCode.error.invalidCode = Formato de código de invitación inválido
+mainMenu.servers.joinViaCode.error.expired = Este código de invitación ha expirado
+mainMenu.servers.joinViaCode.error.failedToConnect = Error al conectar con cualquier dirección disponible
+mainMenu.servers.joinViaCode.status.connecting = Intentando candidatos de conexión...
+
+mainMenu.servers.noFavoriteServers.title = No Hay Servidores Añadidos
+mainMenu.servers.noFavoriteServers.text = Puedes añadir un servidor a tu lista haciendo clic en "Añadir Servidor" abajo.
+mainMenu.servers.noLanServers.title = No Se Encontraron Servidores
+mainMenu.servers.noLanServers.text = Los servidores que sean detectables en la misma red local aparecerán aquí.
+
+# Online Play Settings
+mainMenu.onlinePlay.title = Juego en Línea
+mainMenu.onlinePlay.shareCode = Código para Compartir
+mainMenu.onlinePlay.shareCode.hintActive = Comparte este código con amigos para que puedan unirse a tu mundo usando 'Unirse por Código' en el menú de Servidores.
+mainMenu.onlinePlay.shareCode.hintInactive = Activa 'Permitir que Otros Jugadores se Unan' y presiona Guardar para obtener tu código para compartir.
+mainMenu.onlinePlay.shareCode.ipWarning = Advertencia: Este código para compartir contiene tu dirección IP. Solo compártelo con personas en las que confíes.
+mainMenu.onlinePlay.shareCode.placeholder = Aún no hay código para compartir
+mainMenu.onlinePlay.shareCode.copy = Copiar al Portapapeles
+mainMenu.onlinePlay.setting.allowPlayers = Permitir que Otros Jugadores se Unan
+mainMenu.onlinePlay.setting.password = Contraseña
+mainMenu.onlinePlay.setting.password.placeholder = Sin contraseña
+mainMenu.onlinePlay.setting.includePasswordInCode = Incluir Contraseña en el Código para Compartir
+mainMenu.onlinePlay.status.copiedToClipboard = ¡Copiado al portapapeles!
+mainMenu.onlinePlay.status.connecting = Configurando conexión... Esto puede tardar unos segundos.
+mainMenu.onlinePlay.status.connectedVia = Conectado vía {method}
+mainMenu.onlinePlay.status.failed = Error al configurar la conexión. Intenta de nuevo o verifica la configuración del firewall.
+mainMenu.onlinePlay.natType = Tipo de NAT: {type}
+mainMenu.onlinePlay.natType.Unknown = Desconocido
+mainMenu.onlinePlay.natType.None = Sin NAT (Directo)
+mainMenu.onlinePlay.natType.NatWithUpnp = Estándar (UPnP)
+mainMenu.onlinePlay.natType.NatWithoutUpnp = Restringido (Sin UPnP)
+mainMenu.onlinePlay.natType.DoubleNat = NAT Doble
+mainMenu.onlinePlay.natType.CarrierGradeNat = NAT de Grado Carrier (CGNAT)
+mainMenu.onlinePlay.connectionWarning = Advertencia: Tu configuración de red puede impedir que otros jugadores se conecten.
+mainMenu.onlinePlay.wipWarning = Esta es una característica experimental que depende mucho de tu entorno. Si no funciona, por favor consulta el artículo de soporte en <u><a href="joining-friends">{url}</a></u>.
+
+mainMenu.servers.button.joinServer = Unirse al Servidor
+mainMenu.servers.button.editServer = Editar Servidor
+mainMenu.servers.button.addServer = Añadir Servidor
+
+mainMenu.servers.editPopup.addServer = Añadir Servidor
+mainMenu.servers.editPopup.editServer = Editar Servidor
+mainMenu.servers.editPopup.name = Nombre
+mainMenu.servers.editPopup.error.invalidAddress = Por favor ingresa una dirección válida para el servidor
+mainMenu.servers.editPopup.error.invalidName = Por favor ingresa un nombre válido para el servidor
+
+mainMenu.servers.name = Nombre
+mainMenu.servers.description = Descripción
+mainMenu.servers.online = En Línea
+mainMenu.servers.tags = Etiquetas
+mainMenu.servers.rating = Calificación
+mainMenu.servers.ping = Ping
+
+mainMenu.servers.failedToFetch = Error al obtener la lista de servidores
+
+mainMenu.servers.details.host = Host: {host}
+mainMenu.servers.details.languages = Idiomas Soportados: {languages}
+mainMenu.servers.details.uuid = UUID: {uuid}
+mainMenu.servers.details.online = En Línea: {online}
+mainMenu.servers.details.branch = Rama: {name}
+mainMenu.servers.details.favoriteYes = Favorito: Sí
+mainMenu.servers.details.favoriteNo = Favorito: No
+
+mainMenu.servers.offline.title = Multijugador No Disponible
+mainMenu.servers.offline.description.offline = Estás en modo sin conexión.\n\
+    Para jugar multijugador, reinicia el juego en modo en línea.
+mainMenu.servers.offline.description.connecting = Conectando a los servidores de Hytale, intenta de nuevo en un momento...
+mainMenu.servers.offline.description.unavailable = El multijugador no está disponible actualmente ya que tenemos problemas para alcanzar los servidores de Hytale. Intenta más tarde o reinicia el juego.
+
+# Worlds
+
+mainMenu.worldType = Mundo {worldType}
+mainMenu.worldTypes.adventure = Aventura
+mainMenu.worldTypes.creative = Creativo
+mainMenu.worldTypes.exploration = Exploración
+
+mainMenu.worldCreation.creative.mainDescription = Libera el potencial de tu Avatar y desarrolla tu dominio con poderosas herramientas creativas.
+mainMenu.worlds.creativeModeDescription = Libera el potencial de tu Avatar y desarrolla tu dominio con poderosas herramientas creativas.
+mainMenu.worlds.selectWorld = Selecciona un Mundo
+mainMenu.worlds.selectWorldAppendix = Elige un mundo guardado o comienza uno nuevo
+mainMenu.worlds.editWorld = Editar Mundo
+mainMenu.worlds.failedToDeleteWorld = Error al eliminar el mundo
+mainMenu.worlds.settings = Configuración
+mainMenu.worlds.worldName = Nombre del Mundo
+mainMenu.worlds.gamemode = Modo de Juego
+mainMenu.worlds.flatWorld = Mundo Plano
+mainMenu.worlds.randomWorld = Mundo Aleatorio
+mainMenu.worlds.creativeMode = Modo Creativo
+mainMenu.worlds.creativeModeStandard = Estándar
+mainMenu.worlds.creativeModeHub = Hub Creativo
+mainMenu.worlds.creativeModeGenerated = [TMP] Mundo Generado
+mainMenu.worlds.npcSpawning = NPCs
+mainMenu.worlds.noNpcSpawning = Sin NPCs
+mainMenu.worlds.deleteWorld = Eliminar Mundo
+mainMenu.worlds.deleteWorldConfirmation = ¿Seguro que quieres eliminar el mundo "{name}"?
+mainMenu.worlds.openFolder = Abrir Carpeta
+mainMenu.worlds.createWorld = Crear Mundo
+mainMenu.worlds.saveWorldSettings = Guardar Configuración del Mundo
+mainMenu.worlds.newWorld = Nuevo Mundo
+mainMenu.worlds.worldOptions = Opciones del Mundo
+mainMenu.worlds.defaultWorldName = Nuevo Mundo
+mainMenu.worlds.defaultSettings = Configuración Predeterminada
+mainMenu.worlds.customSettings = Configuración Personalizada
+mainMenu.worlds.settings.pvp = PvP
+mainMenu.worlds.settings.enabled = Habilitado
+mainMenu.worlds.settings.disabled = Deshabilitado
+mainMenu.worlds.settings.fallDamage = Daño por Caída
+mainMenu.worlds.settings.pauseTime = Pausar Tiempo
+mainMenu.worlds.settings.dayNightCycle = [TMP] Ciclo Día / Noche
+mainMenu.worlds.settings.dayDuration = [TMP] Duración del Día (segundos)
+mainMenu.worlds.settings.nightDuration = [TMP] Duración de la Noche (segundos)
+mainMenu.worlds.settings.customTime = [TMP] Tiempo Personalizado
+mainMenu.worlds.settings.applyWorldSettings = Aplicar Configuración
+mainMenu.worlds.settings.restoreSettings = Restablecer Predeterminado
+mainMenu.worlds.settings.deathPenalty = [TMP] Penalización de Inventario al Morir
+mainMenu.worlds.settings.deathPenalty.tooltip = [TMP] Define la penalización de inventario a aplicar cuando el jugador muere.\n\
+<b><color is="#f1ba50">Ninguna</color></b>: El jugador no soltará items al morir.\n\
+<b><color is="#f1ba50">Soltar Todo</color></b>: El jugador soltará todos sus items del inventario al morir.\n\
+<b><color is="#f1ba50">Soltar Parcial</color></b>: El jugador solo soltará items configurados para soltarse al morir en cierta cantidad.
+mainMenu.worlds.settings.resourceLoss = [TMP] Pérdida de Recursos % al Morir
+mainMenu.worlds.settings.durabilityLoss = [TMP] Pérdida de Durabilidad % al Morir
+mainMenu.worlds.settings.deathPenaltyNone = [TMP] Ninguna
+mainMenu.worlds.settings.deathPenaltyDropAll = [TMP] Soltar Todo
+mainMenu.worlds.settings.deathPenaltyPartial = [TMP] Soltar Parcial
+
+mainMenu.worlds.adventureMode.wip.text = [No disponible durante Acceso Anticipado]
+mainMenu.worlds.exploartionMode.wip.text = [Vista previa de desarrollo de Acceso Anticipado]
+mainMenu.worlds.explorationModeDescription = Explora un Eco de Orbis. Construye, fabrica, sobrevive y encuentra una forma de restaurar lo que se perdió.
+mainMenu.worlds.worldDoesntExist.title = Mundo Desconocido
+mainMenu.worlds.worldDoesntExist.message = El mundo que intentabas abrir no existe.
+mainMenu.worlds.noModsFound = No hay mods disponibles
+mainMenu.worlds.mods = Mods
+mainMenu.worlds.modType.pack = Paquete
+mainMenu.worlds.modType.plugin = Plugin
+
+mainMenu.assetEditor.errorModal.missingDirectory.title = Selecciona un Directorio
+mainMenu.assetEditor.errorModal.missingDirectory.text = Establece una ruta de assets antes de usar el editor de assets
+mainMenu.assetEditor.errorModal.invalidDirectory.title = Directorio Inválido
+mainMenu.assetEditor.errorModal.invalidDirectory.text = El directorio seleccionado para el editor de assets no parece ser válido. Debe contener las carpetas Common y Server
+mainMenu.assetEditor.errorModal.openSettingsButton = Abrir Configuración
+
+# Early Access Panel
+mainMenu.earlyAccessPanel.title = Acceso Anticipado\nDescargo de Responsabilidad
+mainMenu.earlyAccessPanel.text = Estás jugando una versión anticipada de Hytale. El juego sigue en desarrollo, así que es posible que encuentres errores y que algunas cosas cambien antes del lanzamiento final.\n\n¡Gracias por tu apoyo!
+# === map ===
+map.title = Mapa del Mundo
+
+map.contextMenu.teleport = Teletransportar
+map.contextMenu.selectLocation = Seleccionar Ubicación
+map.contextMenu.deselectLocation = Deseleccionar Ubicación
+map.contextMenu.removeMarker = Quitar Marcador
+
+map.disabled = Ubicación desconocida
+
+map.actions.placeMarker = Colocar Marcador
+map.actions.zoom = Acercar/Alejar
+map.actions.playerList = Lista de Jugadores
+
+map.playerList.playerCount = ({players, number})
+map.playerList.playerCountWithMax = ({players, number}/{maxPlayers, number})
+map.playerList.worldOnly = Solo Mundo
+map.playerList.titleWorld = Jugadores del Mundo
+map.playerList.titleServer = Jugadores del Servidor
+map.playerList.inWorld = Este jugador está en tu mundo
+
+map.marker.localPlayer = Tú
+map.marker.targetLocation = Ubicación Objetivo
+# === mediaBrowser ===
+mediaBrowser.popularVideos = Videos Populares
+mediaBrowser.popularStreams = Transmisiones Populares
+mediaBrowser.search = Buscar "{query}"
+mediaBrowser.currentlyPlaying = Reproduciendo Actualmente
+mediaBrowser.live = En Vivo
+
+mediaBrowser.youtube.errors.unreachable = Error al alcanzar YouTube
+mediaBrowser.youtube.errors.requestFailed = Error al obtener datos de YouTube
+
+# === menuOverlay ===
+menuOverlay.buttons.returnToGame = Volver al Juego
+menuOverlay.buttons.quitToDesktop = Salir al Escritorio
+menuOverlay.buttons.quitToMainMenu = Salir al Menú Principal
+menuOverlay.buttons.codex = Códice
+menuOverlay.buttons.settings = Configuración
+menuOverlay.buttons.feedback = Enviar Error u Opinión
+menuOverlay.buttons.onlinePlay = Juego en Línea
+
+# === myAvatar ===
+myAvatar.button.resetOptions = Restablecer Avatar
+myAvatar.button.resetClothing = Restablecer Ropa
+myAvatar.button.randomize = Opciones Aleatorias
+myAvatar.button.undo = Deshacer Último Cambio
+myAvatar.button.redo = Rehacer Último Cambio
+myAvatar.button.playEmote = Reproducir Animación
+
+myAvatar.playEmotePopup.title = Reproducir Animación
+
+myAvatar.title = Personalizar Avatar
+
+myAvatar.lockProperty = Haz clic para evitar que esta propiedad cambie al usar el botón Aleatorizar
+myAvatar.unlockProperty = Haz clic para permitir que esta propiedad cambie al usar el botón Aleatorizar
+
+myAvatar.synchronizeHairColor.enable = Haz clic para asegurar que los colores del cabello se emparejen automáticamente
+myAvatar.synchronizeHairColor.disable = Haz clic para evitar que el color del cabello se empareje automáticamente
+
+myAvatar.tabs.General = General
+myAvatar.tabs.Head = Cabeza
+myAvatar.tabs.BodyCharacteristic = Características Corporales
+myAvatar.tabs.Underwear = Ropa Interior
+myAvatar.tabs.Torso = Torso
+myAvatar.tabs.Capes = Capas
+myAvatar.tabs.Legs = Piernas
+myAvatar.tabs.FacialHair = Vello Facial
+myAvatar.tabs.Eyebrows = Cejas
+myAvatar.tabs.Face = Cara
+myAvatar.tabs.Ears = Orejas
+myAvatar.tabs.Mouth = Boca
+myAvatar.tabs.Eyes = Ojos
+myAvatar.tabs.Haircut = Corte de Cabello
+myAvatar.tabs.Pants = Pantalones
+myAvatar.tabs.Overpants = Pantalones Exteriores
+myAvatar.tabs.Undertop = Prenda Interior Superior
+myAvatar.tabs.Overtop = Prenda Exterior Superior
+myAvatar.tabs.Shoes = Zapatos
+myAvatar.tabs.SkinFeature = Característica de Piel
+myAvatar.tabs.HeadAccessory = Accesorio de Cabeza
+myAvatar.tabs.FaceAccessory = Accesorio Facial
+myAvatar.tabs.EarAccessory = Accesorio de Oreja
+myAvatar.tabs.Gloves = Guantes
+myAvatar.tabs.Cape = Capas
+myAvatar.tabs.Emotes = Emoticonos
+
+myAvatar.baseProperties.bodyType = Tipo de Cuerpo
+myAvatar.baseProperties.skinTone = Tono de Piel
+myAvatar.baseProperties.options = Opciones
+
+myAvatar.baseProperties.bodyTypes.masculine = Masculino
+myAvatar.baseProperties.bodyTypes.feminine = Femenino
+
+myAvatar.color = Color
+
+myAvatar.variant = Opción
+
+myAvatar.dropdown.filterBy = Filtrar por:
+
+myAvatar.lockedCosmetics = Cosméticos Bloqueados
+
+myAvatar.unsavedChangesDialog.title = Cambios sin guardar
+myAvatar.unsavedChangesDialog.text = Has hecho cambios en tu Avatar que aún no se han guardado.
+
+myAvatar.lockedCosmeticDialog.title = Cosmético Bloqueado Seleccionado
+myAvatar.lockedCosmeticDialog.text = Has seleccionado un cosmético que requiere una edición especial.\n\nPuedes deshacer esa selección a la última selección válida o\neditar tu selección para elegir un cosmético diferente.
+myAvatar.lockedCosmeticDialog.undoButton = Deshacer Selección
+myAvatar.lockedCosmeticDialog.editButton = Editar Selección
+
+myAvatar.failedToSaveDialog.title = ¡Error al guardar el Avatar!
+myAvatar.failedToSaveDialog.text = Actualmente tenemos algunos problemas al intentar guardar tu avatar.\n\nPor favor intenta de nuevo más tarde.
+myAvatar.failedToSaveDialog.button.tryAgain = Intentar de Nuevo Ahora
+myAvatar.failedToSaveDialog.button.ok = Aceptar
+
+myAvatar.entitlement.gameFounder.titleSuffix = Exclusivo de Cursebreaker Edition
+myAvatar.entitlement.gameFounder.lockedMessage = Para usar este cosmético necesitas la Cursebreaker Edition.
+myAvatar.entitlement.gameFounder.description = Esta parte es exclusiva de la Cursebreaker Edition de Hytale. Desbloquéala mejorando tu edición actual en la Tienda de Hytale.
+
+myAvatar.entitlement.gameDeluxe.titleSuffix = Exclusivo de Supporter Edition
+myAvatar.entitlement.gameDeluxe.lockedMessage = [TMP] Para usar este cosmético necesitas la Supporter Edition.
+myAvatar.entitlement.gameDeluxe.description = Esta parte es exclusiva de la Supporter Edition de Hytale. Desbloquéala mejorando tu edición actual en la Tienda de Hytale.
+
+myAvatar.entitlement.gameStandard.titleSuffix = Exclusivo de Early Access Standard Edition
+myAvatar.entitlement.gameStandard.lockedMessage = [TMP] Para usar este cosmético necesitas la Early Access Standard Edition.
+myAvatar.entitlement.gameStandard.description = Esta parte es exclusiva de la Early Access Standard Edition de Hytale. Desbloquéala mejorando tu edición actual en la Tienda de Hytale.
+
+myAvatar.entitlement.default.lockedMessage = No puedes usar este cosmético ya que está bloqueado.
+
+myAvatar.offline.title = Creador de Avatar No Disponible
+myAvatar.offline.description.offline = Estás en modo sin conexión.\nPara usar el creador de Avatar, reinicia el juego en modo en línea.
+myAvatar.offline.description.connecting = Conectando a los servidores de Hytale, intenta de nuevo en un momento...
+myAvatar.offline.description.unavailable = El creador de Avatar no está disponible actualmente ya que tenemos problemas para alcanzar los servidores de Hytale. Intenta más tarde o reinicia el juego.
+
+# === settings ===
+settings.title = Configuración
+
+settings.tabs.general = General
+settings.tabs.video = Video
+settings.tabs.audio = Audio
+settings.tabs.mouse = Ratón
+settings.tabs.controls = Controles
+settings.tabs.gameplay = Jugabilidad
+settings.tabs.prototype = Prototipo
+
+settings.groups.mouse = Ratón
+settings.groups.audioOutput = Salida
+settings.groups.general = General
+settings.groups.gameplay = Jugabilidad
+settings.groups.rendering = Renderizado
+settings.groups.advancedRendering = Renderizado Avanzado
+settings.groups.ui = Interfaz de Usuario
+settings.groups.development = Desarrollo
+settings.groups.language = Idioma
+settings.groups.options = Opciones
+settings.groups.controls.movement = Movimiento
+settings.groups.controls.actions = Acciones
+settings.groups.controls.creative = Creativo
+settings.groups.controls.menus = Menús
+settings.groups.controls.blockPlacement = Colocación de Bloques
+settings.groups.controls.builderTools = Herramientas de Construcción
+settings.groups.controls.misc = Varios
+settings.groups.controls.debug = Depuración
+settings.groups.builderTools = Herramientas de Construcción
+settings.groups.movement = Movimiento
+settings.groups.mantling = Escalado
+settings.groups.camera = Cámara
+settings.groups.sprint = Fuerza de Carrera
+settings.groups.slide = Fuerza de Deslizamiento
+settings.groups.stamina = Resistencia
+settings.groups.weaponPullback = Retracción de Arma
+settings.groups.entityui = UI de Entidad
+settings.groups.playselect = Herramienta de Selección de Juego
+settings.groups.playpaint = Herramienta de Pintura de Juego
+settings.groups.paint = Pintura
+settings.groups.debug = Depuración
+settings.groups.mounts = Monturas
+settings.groups.creativeMode = Modo Creativo
+settings.groups.pickupLocations = Ubicaciones de Recogida Preferidas
+settings.groups.accessibility = Accesibilidad
+
+settings.percentagePlayGizmoLength = Ancho Porcentual para Renderizado de Gizmo
+settings.minPlaySelectGizmoSize = Tamaño Mínimo de Gizmo
+settings.maxPlaySelectGizmoSize = Tamaño Máximo de Gizmo
+
+settings.paintOperationIgnoreHistoryLength = Longitud de Historial Ignorado de Pintura de Juego
+
+# Quick Settings Categories
+settings.category.movementFlight = Movimiento y Vuelo
+settings.category.placementSettings = Configuración de Colocación
+settings.category.toolSettings = Configuración de Herramientas
+settings.category.brushSettings = Configuración de Pinceles
+settings.category.soundSettings = Configuración de Audio
+settings.category.selectionSettings = Configuración de Selección
+settings.category.uiVisibility = Visibilidad de UI
+settings.category.displayNotifications = Visualización y Notificaciones
+
+# Quick Settings Labels
+settings.noClip = Sin Colisión
+settings.flightMode = Modo de Vuelo
+settings.flightMode.hover = Flotar
+settings.flightMode.directional = Direccional
+settings.flightInertia = Inercia de Vuelo
+settings.flightSpeedMultiplier = Velocidad de Movimiento
+settings.airPlacement = Colocación en el Aire
+settings.allowNPCDetection = Permitir Detección de NPC
+settings.respondToHit = Responder al Golpe
+settings.toolReachDistance = Distancia de Alcance de Herramienta
+settings.toolDelayMin = Retraso Mínimo de Herramienta
+settings.brushOpacity = Opacidad del Pincel
+settings.enableBrushShapeRendering = Habilitar Renderizado de Forma de Pincel
+settings.brushSoundsEnabled = Sonidos de Pincel
+settings.brushSoundVolume = Volumen de Sonido del Pincel
+settings.selectionOpacity = Opacidad de Selección
+settings.selectionPanelOpacity = Opacidad del Panel de Selección
+settings.displayLegend = Mostrar Leyenda
+settings.showToolNotifications = Mostrar Notificaciones de Herramientas
+settings.laserPointerColor = Color del Puntero Láser
+settings.laserPointerColor.description = El color hexadecimal predeterminado para la herramienta de puntero láser
+settings.fullbright = Iluminación Completa
+
+# Quick Settings UI
+settings.dragToReorder = Arrastra para reordenar
+settings.resetToDefaults = Restablecer Valores Predeterminados
+settings.resetToDefaults.tooltip = Restablece todas las configuraciones rápidas a sus valores predeterminados
+
+settings.resetOptions = Restablecer Opciones
+settings.useSystemLanguage = Usar Idioma del Sistema
+settings.language = Idioma
+settings.language.description = Establece el idioma mostrado por el juego.
+settings.fullscreen = Pantalla Completa
+settings.noAuthName = Nombre Sin Autenticación
+settings.resolution = Resolución
+settings.windowSize = Tamaño de Ventana
+settings.windowResize = Seleccionar para Redimensionar
+settings.customResolution = Personalizada ({size})
+settings.graphicsPreset = Ajuste Preestablecido de Gráficos
+settings.graphicsPreset.low = Bajo
+settings.graphicsPreset.low.description = Prioriza el rendimiento sobre la fidelidad.
+settings.graphicsPreset.medium = Medio
+settings.graphicsPreset.medium.description = Un equilibrio entre fidelidad y rendimiento.
+settings.graphicsPreset.high = Alto
+settings.graphicsPreset.high.description = Prioriza la fidelidad sobre el rendimiento.
+settings.graphicsPreset.epic = Épico
+settings.graphicsPreset.epic.description = Calidad ante todo.
+settings.graphicsPreset.custom = Personalizada
+settings.maximized = Maximizada
+settings.vsync = V-Sync
+settings.vsync.description = Habilitar V-Sync limitará la cantidad de fotogramas por segundo a la tasa de refresco de tu monitor.
+settings.fpsLimit = FPS Máximo
+settings.unlimitedFps = FPS Ilimitado
+settings.viewDistance = Distancia de Vista
+settings.viewDistance.description = Establece qué tan lejos puedes ver.
+settings.viewDistance.performanceWarning = Recomendado: 64GB de RAM y 16GB de VRAM.
+settings.fieldOfView = Campo de Visión
+settings.sprintFovEffect = Efecto FOV de Carrera
+settings.sprintFovIntensity = Intensidad FOV de Carrera
+settings.viewBobbingEffect = Efecto de Balanceo de Vista
+settings.viewBobbingIntensity = Intensidad de Balanceo de Vista
+settings.cameraShakeEffect = Efecto de Sacudida de Cámara
+settings.firstPersonCameraShakeIntensity = Intensidad de Sacudida de Cámara en Primera Persona
+settings.thirdPersonCameraShakeIntensity = Intensidad de Sacudida de Cámara en Tercera Persona
+settings.creativeInteractionDistance = Distancia de Interacción Creativa
+settings.adventureInteractionDistance = Distancia de Interacción General
+settings.gizmoScaleMultiplier = Escala de UI de Gizmo de Rotación / Traslación
+settings.laserPointerColor = Color Predeterminado del Puntero Láser
+settings.laserPointerColor.description = El color hexadecimal predeterminado para la herramienta de puntero láser (ej. #3CFAE6)
+settings.useBlockSubfaces = Usar Subcaras de Bloques
+settings.displayBlockSubfaces = Mostrar Subcaras de Bloques
+settings.displayBlockBoundaries = Mostrar Límites de Bloques
+settings.placeBlocksAtRange = Colocar Bloques a Distancia
+settings.placeBlocksAtRangeInAdventureMode = ---> Fuera del Modo Creativo
+settings.blockPlacementSupportValidation = Validación de Soporte de Colocación de Bloques
+settings.blockPlacementFluidity = Fluidez de Colocación de Bloques Creativa
+settings.resetMouseSensitivityDuration = Tiempo para Restaurar Sensibilidad Completa del Ratón
+settings.automaticRenderScale = Escala de Renderizado Automática
+settings.automaticRenderScale.description = Establece automáticamente la escala de renderizado según tu GPU.
+settings.renderScale = Escala de Renderizado
+settings.renderScale.description = El porcentaje de la resolución de pantalla para renderizar el juego.
+settings.placementPreview = Vista Previa de Colocación de Bloques
+settings.placementPreview.description = Elige para qué tipos de bloques se mostrará una vista previa de colocación (cuando sostienes un bloque en la mano).\n\
+<b><color is="#f1ba50">Ninguna</color></b>: La vista previa nunca se mostrará.\n\
+<b><color is="#f1ba50">Todos</color></b>: La vista previa se mostrará para cualquier bloque.\n\
+<b><color is="#f1ba50">Multipart</color></b>: La vista previa solo se mostrará para bloques más grandes que un solo bloque.
+settings.placementPreview.none = Ninguna
+settings.placementPreview.all = Todos
+settings.placementPreview.multipart = Multipart
+settings.displayCombatText = Mostrar Números de Daño
+settings.displayCombatText.description = Si se mostrarán elementos como números de daño cuando esté habilitado por el servidor. Si el servidor deshabilita esta característica, el texto de combate no se mostrará independientemente de esta configuración.
+settings.displayEntityStatBars = Mostrar Barras de Salud de Entidades
+settings.displayEntityStatBars.description = Si la UI de barra de estado (ej. salud) se mostrará sobre las entidades cuando esté habilitado por el servidor. Si el servidor deshabilita esta característica, las barras de salud no se mostrarán independientemente de esta configuración.
+settings.displayNetworkQualityWarnings = Mostrar Advertencias de Calidad de Red
+settings.displayNetworkQualityWarnings.description = Si se mostrarán los iconos de advertencia de calidad de red en el HUD.
+settings.displayInputBindingsOnHud = Mostrar Asignaciones de Entrada en el HUD
+settings.displayInputBindingsOnHud.description = Si se mostrarán las asignaciones de teclas contextuales en el HUD.
+settings.hideHud = Ocultar HUD
+settings.hideHud.description = Oculta todos los elementos del HUD.
+settings.hideHotbar = Ocultar Barra Rápida
+settings.hideHotbar.description = Oculta la barra rápida y elementos relacionados.
+settings.hideCompass = Ocultar Brújula
+settings.hideCompass.description = Oculta la brújula.
+settings.hideNotifications = Ocultar Notificaciones
+settings.hideNotifications.description = Oculta las ventanas emergentes de notificaciones.
+settings.hideChat = Ocultar Chat
+settings.hideChat.description = Oculta la ventana de chat (no impide recibir mensajes).
+settings.hideHeldItem = Ocultar Item Sostenido
+settings.hideHeldItem.description = Oculta el item sostenido en tu mano (vista en primera persona).
+settings.maxChatMessages = Mensajes Máximos de Chat
+settings.maxChatMessages.description = Determina el número máximo de mensajes a mantener listados en el chat.
+settings.cameraBasedFlying = Vuelo Relativo a la Cámara
+settings.cameraBasedFlying.description = Configura cómo funciona el vuelo.\n\
+<b><color is="#f1ba50">Activado</color></b>: Te moverás basándote en hacia dónde estás mirando.\n\
+<b><color is="#f1ba50">Desactivado</color></b>: Siempre te moverás de la misma manera sin importar hacia dónde estés mirando.
+settings.showToolNotifications = Mostrar Notificaciones de Herramientas
+settings.cameraShoulder = Hombro de Cámara
+settings.cameraShoulder.left = Izquierdo
+settings.cameraShoulder.right = Derecho
+settings.cameraShoulder.description = Establece sobre qué hombro mirar en tercera persona.
+
+settings.lod = Detalle del Mundo
+settings.lod.lowest = Más Bajo
+settings.lod.low = Bajo
+settings.lod.medium = Medio
+settings.lod.high = Alto
+settings.lod.maximum = Máximo
+settings.lod.description = Ajusta el nivel de detalle en el mundo. Los ajustes más altos mejoran el renderizado de objetos a distancia, pero reducen mucho el rendimiento.
+settings.antialiasing = Anti-Aliasing
+settings.antialiasing.description = Suaviza los bordes de la geometría para mejorar la calidad de la imagen. Cuando uses una escala de renderizado más baja, se recomienda usar anti-aliasing de alta calidad.
+settings.antialiasing.off = Desactivado
+settings.antialiasing.fxaa = Bajo (FXAA)
+settings.antialiasing.taa = Alto (TAA)
+settings.shaderQuality = Calidad de Sombreado
+settings.shaderQuality.low = Bajo
+settings.shaderQuality.medium = Medio
+settings.shaderQuality.high = Alto
+settings.shaderQuality.description = La resolución usada para efectos de iluminación y sombreado.
+settings.bloomQuality = Bloom
+settings.bloomQuality.off = Desactivado
+settings.bloomQuality.low = Bajo
+settings.bloomQuality.medium = Medio
+settings.bloomQuality.high = Alto
+settings.bloomQuality.description = Bloom añade un efecto brillante alrededor de fuentes intensas de luz. Los ajustes preestablecidos más altos mejorarán la calidad del efecto, pero no la intensidad.
+settings.dofQuality = DOF
+settings.dofQuality.off = Desactivado
+settings.dofQuality.low = Bajo
+settings.dofQuality.medium = Medio
+settings.dofQuality.high = Alto
+settings.dofQuality.description = Desenfoca objetos fuera de foco en la distancia
+settings.useSunshaft = Rayos de Sol
+settings.useSunshaft.description = Muestra rayos de sol brillando a través de las hojas.
+settings.useFoliageFading = Desvanecimiento de Follaje
+settings.useFoliageFading.description = Habilita el desvanecimiento del follaje a distancia para mejorar el rendimiento y reducir el parpadeo.
+settings.shadowQuality = Calidad de Sombras
+settings.shadowQuality.low = Bajo
+settings.shadowQuality.medium = Medio
+settings.shadowQuality.high = Alto
+settings.shadowQuality.description = Ajusta la calidad de las sombras en tiempo real y con qué frecuencia se actualizan.
+settings.particleQuality = Calidad de Partículas
+settings.particleQuality.medium = Medio
+settings.particleQuality.high = Alto
+settings.particleQuality.description = Ajusta la calidad y densidad de los efectos de partículas.
+settings.depthBuffer = Precisión del Búfer de Profundidad
+settings.depthBuffer.low = Bajo
+settings.depthBuffer.high = Alto
+settings.depthBuffer.description = Ajusta la precisión de profundidad de la imagen renderizada. Una mayor precisión puede ayudar a reducir el parpadeo de objetos a distancia.
+
+settings.joinCameraPref = Preferencia de Cámara (Al Aparecer)
+settings.joinCameraPref.description = Qué punto de vista de cámara preferir cuando te unes a un mundo.\n\
+¡Los servidores pueden anular esto!
+settings.joinCameraPref.first = Primera Persona
+settings.joinCameraPref.third = Tercera Persona
+settings.joinCameraPref.lastUsed = Recordar Último Usado
+
+settings.diagnosticMode = Modo de Diagnóstico
+settings.diagnosticMode.description = Habilitar el modo de diagnóstico se recomienda si planeas crear contenido. El modo de diagnóstico imprimirá más mensajes de error sobre contenido mal configurado.
+
+settings.useBlockyModelShaderWorkaround = Solución para Modelo Blocky
+settings.useBlockyModelShaderWorkaround.description = En algunas Macs con hardware NVIDIA, el renderizado de modelos es muy lento sin esta solución. Reinicia el juego para que el cambio surta efecto.
+
+settings.mouseRawInputMode = Modo de Entrada Directa
+settings.mouseInverted = Invertir Ratón
+settings.mouseXSpeed = Velocidad Arriba/Abajo
+settings.mouseYSpeed = Velocidad Izquierda/Derecha
+settings.invertMouseWheelScrollDirection = Invertir Dirección de Desplazamiento de Rueda del Ratón
+settings.invertMouseWheelScrollDirection.description = Invierte la dirección de desplazamiento de la rueda del ratón (notablemente usado al cambiar ranuras de la barra rápida).
+settings.outputDevice = Dispositivo de Salida
+settings.masterVolume = Volumen Maestro
+settings.musicVolume = Volumen de Música
+settings.sfxVolume = Volumen de Efectos de Sonido
+settings.ambientVolume = Volumen de Ambiente
+settings.uiVolume = Volumen de UI
+settings.outputMode = Modo de Salida
+settings.outputMode.description = Configura el canal de salida de audio.\n\
+<b><color is="#f1ba50">Predeterminado</color></b>: Selecciona automáticamente la mejor opción para tu dispositivo de salida elegido.
+settings.outputMode.default = Predeterminado
+settings.outputMode.stereo = Estéreo (Altavoces)
+settings.outputMode.stereoHrtf = Estéreo (Auriculares)
+settings.outputMode.mono = Mono
+settings.dynamicUiScaling = Escalado Dinámico de UI
+settings.uiScale = Escala de UI
+
+settings.defaultAudioDevice = Predeterminado
+
+settings.bindingPopup.bind = Asignar "{binding}"
+settings.bindingPopup.pressKey = Presiona cualquier tecla o esc para cancelar
+settings.bindings.clear = Eliminar la asignación de tecla actual.
+
+settings.bindings.MoveForwards = Avanzar
+settings.bindings.MoveBackwards = Retroceder
+settings.bindings.StrafeLeft = Mover Izquierda
+settings.bindings.StrafeRight = Mover Derecha
+settings.bindings.Jump = Saltar
+settings.bindings.Crouch = Agacharse/Deslizarse/Rodar
+settings.bindings.Crouch.description = <b>Deslizarse</b>: Presiona esta asignación mientras corres para deslizarte.\n<b>Rodar</b>: Presiona esta asignación cuando caigas para rodar.
+settings.bindings.Sprint = Correr
+settings.bindings.FlyUp = Volar Arriba
+settings.bindings.FlyDown = Volar Abajo
+settings.bindings.Walk = Caminar
+settings.bindings.Chat = Alternar Chat
+settings.bindings.ShowPlayerList = Mostrar Lista de Jugadores
+settings.bindings.OpenInventory = Abrir Inventario
+settings.bindings.OpenMap = Abrir Mapa
+settings.bindings.OpenDevTools = Abrir Herramientas de Desarrollo
+settings.bindings.DropItem = Soltar Item
+settings.bindings.ShowUtilitySlotSelector = Mostrar Selector de Ranura de Utilidad
+settings.bindings.ToggleBuilderToolsLegend = Alternar Leyenda de Herramientas de Construcción
+settings.bindings.OpenToolsSettings = Abrir Herramientas Creativas
+
+settings.bindings.ToolPaintBrush = Herramienta de Pincel de Pintura
+settings.bindings.ToolSculptBrush = Herramienta de Pincel de Escultura
+settings.bindings.ToolSelectionTool = Herramienta de Selección
+settings.bindings.ToolPaste = Herramienta de Pegar
+settings.bindings.ToolLine = Herramienta de Línea
+
+settings.bindings.SwitchCameraMode = Cambiar Modo de Cámara
+settings.bindings.ActivateCameraRotation = Activar Rotación de Cámara
+settings.bindings.ToggleProfiling = Alternar Perfilado
+settings.bindings.SwitchHudVisibility = Cambiar Visibilidad del HUD
+settings.bindings.ToggleFullscreen = Alternar Pantalla Completa
+settings.bindings.Command = Comando
+settings.bindings.Command.description = Presiona para abrir la ventana de chat con una '/' ya escrita para ingresar un comando del servidor. La lista de comandos del servidor está disponible escribiendo /help.
+settings.bindings.TakeScreenshot = Tomar Captura de Pantalla
+settings.bindings.IncreaseSpeedMultiplier = Aumentar Multiplicador de Velocidad
+settings.bindings.DecreaseSpeedMultiplier = Disminuir Multiplicador de Velocidad
+settings.bindings.ToggleCreativeCollision = Alternar Colisión Creativa
+settings.bindings.ToggleFlyCamera = Alternar Cámara de Vuelo
+settings.bindings.ToggleDebugScreens = Alternar Pantallas de Depuración
+
+settings.bindings.BlockInteractAction = Interactuar con un Bloque
+settings.bindings.RotateBlock = Rotar un Bloque
+settings.bindings.PrimaryItemAction = Acción Principal
+settings.bindings.SecondaryItemAction = Acción Secundaria
+settings.bindings.TertiaryItemAction = Acción Terciaria
+settings.bindings.PickBlock = Recoger un Bloque
+settings.bindings.SwitchGameMode = Cambiar Modo de Juego
+settings.bindings.ToggleBlockPreview = Alternar Vista Previa de Bloque
+settings.bindings.OpenMachinimaEditor = Abrir Editor de Machinima
+settings.bindings.OpenBuilderToolsUI = Abrir UI de Herramientas de Construcción
+settings.bindings.HotbarSlot1 = Ranura de Barra Rápida 1
+settings.bindings.HotbarSlot2 = Ranura de Barra Rápida 2
+settings.bindings.HotbarSlot3 = Ranura de Barra Rápida 3
+settings.bindings.HotbarSlot4 = Ranura de Barra Rápida 4
+settings.bindings.HotbarSlot5 = Ranura de Barra Rápida 5
+settings.bindings.HotbarSlot6 = Ranura de Barra Rápida 6
+settings.bindings.HotbarSlot7 = Ranura de Barra Rápida 7
+settings.bindings.HotbarSlot8 = Ranura de Barra Rápida 8
+settings.bindings.HotbarSlot9 = Ranura de Barra Rápida 9
+settings.bindings.Ability1ItemAction = Usar Habilidad 1
+settings.bindings.Ability2ItemAction = Usar Habilidad 2
+settings.bindings.Ability3ItemAction = Usar Habilidad 3
+settings.bindings.UndoItemAction = Deshacer
+settings.bindings.RedoItemAction = Rehacer
+settings.bindings.AddRemoveFavoriteMaterialItemAction = Añadir/Quitar Material Favorito
+settings.bindings.DismountAction = Montar/Desmontar
+settings.bindings.AlternatePlaySculptBrushModeModifier = Cambiar Modificador de Pincel de Escultura
+settings.bindings.UsePaintModeForBrush = Usar Modo de Pintura para Pincel
+settings.bindings.SelectBlockFromSet = Seleccionar Bloque del Conjunto
+settings.bindings.PastePreview = Vista Previa de Pegar
+settings.bindings.ToggleFlyCameraControlTarget = Alternar Objetivo de Control de Cámara de Vuelo
+settings.bindings.ToggleFlyCameraControlTarget.description = Alterna el objetivo controlado por la cámara de vuelo, ya sea la cámara misma o el jugador.
+settings.bindings.PreviousBuilderToolsLegendPage = Leyenda - Página Anterior
+settings.bindings.NextBuilderToolsLegendPage = Leyenda - Página Siguiente
+
+settings.autoJumpObstacle = Subida Automática
+settings.autoJumpObstacle.description = Con esta configuración habilitada, caminarás automáticamente sobre bloques con una altura máxima de 1 unidad.
+settings.enableUtilityQuickSwap = Habilitar Intercambio Rápido de Utilidad
+settings.enableUtilityQuickSwap.description = Cuando está habilitado, tocar la asignación cambiará instantáneamente al siguiente item en tu rueda de utilidad.
+settings.enableArachnophobiaMode = Habilitar Modo Aracnofobia
+settings.enableArachnophobiaMode.description = Cuando está habilitado, las arañas serán reemplazadas por otro modelo (el predeterminado del servidor es un cangrejo).\n\n<b><color is="#b32626">¡Esta configuración requiere que vuelvas al menú principal para surtir efecto!</color></b>
+settings.autoJumpGap = Saltar Automáticamente sobre Huecos
+settings.builderMode = Modo Constructor
+settings.builderMode.tooltip = Cuando está activado Y en modo Creativo, deshabilita algunas características (ej. efectos de caída, balanceo de cabeza, etc...)
+
+settings.mantling = Habilitar/Deshabilitar Escalado
+settings.minVelocityMantling = Velocidad Y mínima para escalar
+settings.maxVelocityMantling = Velocidad Y máxima para escalar
+settings.jumpForceSpeedMultiplierStep = Fuerza de salto añadida por aumento de nivel de velocidad
+settings.maxJumpForceSpeedMultiplier = Valor máximo añadido a la fuerza de salto
+settings.mantlingCameraOffsetY = Desplazamiento Y de Cámara al Escalar
+settings.mantleBlockHeight = Altura de Bloque para Escalar
+
+settings.sprintForce = Fuerza de Carrera
+settings.sprintAccelerationDuration = Duración de Aceleración
+settings.sprintDecelerationDuration = Duración de Desaceleración
+settings.sprintAccelerationEasingType = Tipo de Suavizado de Aceleración
+settings.sprintDecelerationEasingType = Tipo de Suavizado de Desaceleración
+
+settings.slideDecelerationEasingType = Tipo de Suavizado de Desaceleración
+settings.slideDecelerationDuration = Duración de Desaceleración
+
+settings.staminaLowAlertPercent = Porcentaje de Alerta de Resistencia Baja
+settings.staminaDebugInfo = Mostrar Información de Depuración de Resistencia
+
+settings.weaponPullback = Retracción de Arma
+settings.itemAnimationsClipGeometry = Geometría de Recorte de Animaciones de Items (Por Animación)
+settings.itemsClipGeometry = Geometría de Recorte de Items (Por Item)
+settings.overrideFirstPersonAnimations = Usar Animaciones de Primera Persona de Sobrescritura
+
+settings.showEntityMarkers = Mostrar Marcadores de Entidades
+
+settings.entityUIMaxEntities = Entidades Máximas
+settings.entityUIMaxDistance = Distancia Máxima
+settings.entityUIHideDelay = Retraso de Ocultación
+settings.entityUIFadeInDuration = Duración de Aparición
+settings.entityUIFadeOutDuration = Duración de Desaparición
+
+settings.mountMinTurnRate = Tasa de Giro Mínima
+settings.mountMinTurnRate.tooltip = La tasa mínima a la que la montura puede girar (grados por segundo)
+settings.mountMaxTurnRate = Tasa de Giro Máxima
+settings.mountMaxTurnRate.tooltip = La tasa máxima a la que la montura puede girar (grados por segundo)
+settings.mountSpeedMinTurnRate = Tasa de Giro Mínima por Velocidad
+settings.mountSpeedMinTurnRate.tooltip = Desde esta velocidad y superior, se aplicará la tasa de giro mínima (mayor velocidad = giro más lento)
+settings.mountSpeedMaxTurnRate = Tasa de Giro Máxima por Velocidad
+settings.mountSpeedMaxTurnRate.tooltip = Desde esta velocidad e inferior, se aplicará la tasa de giro máxima (mayor velocidad = giro más lento)
+settings.mountForwardsAccelerationEasingType = Tipo de Suavizado de Aceleración Hacia Adelante
+settings.mountForwardsAccelerationEasingType.tooltip = La curva de suavizado a usar para la aceleración hacia adelante
+settings.mountForwardsDecelerationEasingType = Tipo de Suavizado de Desaceleración Hacia Adelante
+settings.mountForwardsDecelerationEasingType.tooltip = La curva de suavizado a usar para la desaceleración hacia adelante
+settings.mountBackwardsAccelerationEasingType = Tipo de Suavizado de Aceleración Hacia Atrás
+settings.mountBackwardsAccelerationEasingType.tooltip = La curva de suavizado a usar para la aceleración hacia atrás
+settings.mountBackwardsDecelerationEasingType = Tipo de Suavizado de Desaceleración Hacia Atrás
+settings.mountBackwardsDecelerationEasingType.tooltip = La curva de suavizado a usar para la desaceleración hacia atrás
+settings.mountForwardsAccelerationDuration = Duración de Aceleración Hacia Adelante
+settings.mountForwardsAccelerationDuration.tooltip = La duración que tarda en alcanzar la velocidad máxima al correr hacia adelante
+settings.mountForwardsDecelerationDuration = Duración de Desaceleración Hacia Adelante
+settings.mountForwardsDecelerationDuration.tooltip = La duración que tarda en alcanzar el estado de reposo después de correr hacia adelante
+settings.mountBackwardsAccelerationDuration = Duración de Aceleración Hacia Atrás
+settings.mountBackwardsAccelerationDuration.tooltip = La duración que tarda en alcanzar la velocidad máxima al correr hacia atrás
+settings.mountBackwardsDecelerationDuration = Duración de Desaceleración Hacia Atrás
+settings.mountBackwardsDecelerationDuration.tooltip = La duración que tarda en alcanzar el estado de reposo después de correr hacia atrás
+settings.mountForcedAccelerationMultiplierSetting = Multiplicador de Aceleración Forzada
+settings.mountForcedAccelerationMultiplierSetting.tooltip = El multiplicador usado para reducir la duración de aceleración al presionar la entrada de Carrera al correr
+settings.mountForcedDecelerationMultiplierSetting = Multiplicador de Desaceleración Forzada
+settings.mountForcedDecelerationMultiplierSetting.tooltip = El multiplicador usado para reducir la duración de desaceleración al presionar la entrada de movimiento opuesta a la velocidad actual
+settings.mountRequireNewInput = Requerir Nueva Entrada Después de Desaceleración Forzada
+settings.mountRequireNewInput.tooltip = Si tienes que soltar y presionar la entrada de movimiento para moverte de nuevo después de una desaceleración forzada
+settings.displayTempPrefix = Mostrar Etiquetas [TMP] en el Texto
+
+settings.armorItemsPickupLocation = Items de Armadura
+settings.armorItemsPickupLocation.description = Elige dónde se guardarán los items de armadura al recogerlos.\n\
+<b><color is="#f1ba50">Barra Rápida</color></b>: Los nuevos items irán primero a la barra rápida, una vez llena, irán al inventario.\n\
+<b><color is="#f1ba50">Inventario</color></b>: Los nuevos items irán primero al inventario, una vez lleno, irán a la barra rápida.
+
+settings.weaponAndToolItemsPickupLocation = Items de Armas y Herramientas
+settings.weaponAndToolItemsPickupLocation.description = Elige dónde se guardarán los items de armas y herramientas al recogerlos.\n\
+<b><color is="#f1ba50">Barra Rápida</color></b>: Los nuevos items irán primero a la barra rápida, una vez llena, irán al inventario.\n\
+<b><color is="#f1ba50">Inventario</color></b>: Los nuevos items irán primero al inventario, una vez lleno, irán a la barra rápida.
+
+settings.usableItemsPickupLocation = Items Usables
+settings.usableItemsPickupLocation.description = Elige dónde se guardarán los items usables al recogerlos.\n\
+<b><color is="#f1ba50">Barra Rápida</color></b>: Los nuevos items irán primero a la barra rápida, una vez llena, irán al inventario.\n\
+<b><color is="#f1ba50">Inventario</color></b>: Los nuevos items irán primero al inventario, una vez lleno, irán a la barra rápida.
+
+settings.solidBlockItemsPickupLocation = Items de Bloques Sólidos
+settings.solidBlockItemsPickupLocation.description = Elige dónde se guardarán los items de bloques sólidos al recogerlos.\n\
+<b><color is="#f1ba50">Barra Rápida</color></b>: Los nuevos items irán primero a la barra rápida, una vez llena, irán al inventario.\n\
+<b><color is="#f1ba50">Inventario</color></b>: Los nuevos items irán primero al inventario, una vez lleno, irán a la barra rápida.
+
+settings.miscItemsPickupLocation = Items Varios
+settings.miscItemsPickupLocation.description = Elige dónde se guardarán los items varios al recogerlos.\n\
+<b><color is="#f1ba50">Barra Rápida</color></b>: Los nuevos items irán primero a la barra rápida, una vez llena, irán al inventario.\n\
+<b><color is="#f1ba50">Inventario</color></b>: Los nuevos items irán primero al inventario, una vez lleno, irán a la barra rápida.
+
+settings.pickupLocation.hotbar = Barra Rápida
+settings.pickupLocation.storage = Inventario
+
+settings.cameraBasedClimbing = Escalada Relativa a la Cámara
+settings.cameraBasedClimbing.description = Configura cómo funciona la escalada.\n\
+<b><color is="#f1ba50">Activado</color></b>: Al presionar adelante, te moverás basándote en hacia dónde estás mirando.\n\
+<b><color is="#f1ba50">Desactivado</color></b>: Siempre te moverás de la misma manera sin importar hacia dónde estés mirando.
+
+settings.crouchBehavior = Comportamiento de Agacharse
+settings.sprintBehavior = Comportamiento de Carrera
+settings.walkBehavior = Comportamiento de Caminar
+settings.inputMode.hold = Mantener
+settings.inputMode.toggle = Alternar
+
+settings.resetToDefaultsConfirmationModal.title = Restablecer Configuración
+settings.resetToDefaultsConfirmationModal.text = ¿Seguro que quieres restablecer toda la configuración a sus valores predeterminados?
+# === timeline ===
+timeline.frame = Fotograma
+timeline.currentFrame = Fotograma: {frame, number}
+
+timeline.tabs.properties = Propiedades
+timeline.tabs.events = Eventos
+
+timeline.toolbar.addActor = Añadir Actor
+timeline.toolbar.restart = Reiniciar ({keybind})
+timeline.toolbar.togglePause = Alternar Pausa ({keybind})
+timeline.toolbar.toggleLoop = Alternar Bucle
+
+timeline.events.add = Añadir Evento
+
+# === Feedback Dialog ===
+feedback.title = Enviar Error u Opinión
+feedback.selectType = ¿Qué te gustaría enviar?
+
+feedback.feedback.title = Enviar Opinión
+feedback.feedback.description = Ayúdanos a mejorar Hytale compartiendo tus pensamientos y sugerencias.
+feedback.feedback.button.label = Opinión
+feedback.feedback.button.tooltip = Enviar opinión
+
+feedback.bugreport.title = Reportar un Error
+feedback.bugreport.description = ¿Encontraste algo que no funciona? Déjanos saber para que podamos arreglarlo.
+feedback.bugreport.button.label = Reportar Error
+feedback.bugreport.button.tooltip = Reportar un error
+feedback.bugreport.includeLogFile = Incluir archivo de registro actual
+
+feedback.type.feedback = Opinión
+feedback.type.bugreport = Reporte de Error
+
+feedback.warning.abuse = El abuso de la función de reporte de errores y opinión puede llevar a una suspensión de cuenta.
+
+feedback.field.type = Tipo
+feedback.field.summary = Resumen
+feedback.field.summary.placeholder = Resumen breve de tu opinión o error
+feedback.field.description = Descripción
+feedback.field.description.placeholder = Proporciona información detallada sobre tu opinión o reporte de error
+feedback.field.attachments = Adjuntos
+
+feedback.attachments.addScreenshot = Añadir Capturas de Pantalla
+feedback.attachments.addLogFile = Añadir Archivos de Registro Extra
+feedback.attachments.selectScreenshot = Seleccionar capturas de pantalla para adjuntar
+feedback.attachments.selectLogFile = Seleccionar archivos de registro para adjuntar
+
+feedback.submit = Enviar
+feedback.submitting = Enviando...
+
+feedback.error.summaryRequired = Por favor ingresa un resumen
+feedback.error.descriptionRequired = Por favor ingresa una descripción
+feedback.error.unknown = Ocurrió un error. Por favor intenta de nuevo.
+feedback.error.maxAttachments = Solo puedes adjuntar hasta 3 archivos
+feedback.error.fileTooLarge = "{file}" es demasiado grande ({size}MB). El tamaño máximo de archivo es {maxSize}
+feedback.error.invalidFileType = "{file}" no es un tipo de archivo soportado. Solo se permiten archivos .jpg, .jpeg, .png y .log
+feedback.error.fileNotFound = No se pudo encontrar "{file}"
+feedback.error.fileError = No se pudo leer "{file}"
+
+feedback.success.title = ¡Gracias!
+feedback.success.feedback = ¡Tu opinión ha sido enviada exitosamente. Apreciamos tu aporte!
+feedback.success.bugreport = ¡Tu reporte de error ha sido enviado exitosamente. Lo revisaremos!
+feedback.success.submitMore = Enviar Más
+
+
+bugReportButton.tooltip = Reportar un Error u Opinión
