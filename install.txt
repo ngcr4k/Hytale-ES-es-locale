@@ -1,5 +1,0 @@
-Para instalar la traducción al Español debes ir a la carpeta del juego, para ello puedes:
-
-    1. Pulsar Windows+R y escribir %appdata%\Hytale\install\release\package\game\latest\Client\Data\Shared\Language
-    2. Una vez en esa carpeta debes descomprimir la carpeta es-ES ahí mismo
-    3. Ir al juego y en la configuración cambiar el lenguaje por defecto a Español, los textos no traducidos o con errores aparecerán en Inglés, por lo tanto no se romperá nada.
