@@ -15,3 +15,6 @@ Sigue estos pasos para instalar la traducción en **Hytale**:
 
 - Los textos **no traducidos** o **con errores** aparecerán en **Inglés**.
 - Esto es normal y **no rompe nada**.
+
+
+![Imagen del menú principal](https://i.imgur.com/DwqBTEJ.jpeg)
